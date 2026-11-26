@@ -28,7 +28,7 @@ The 30-candidate synthetic fairness example has group impact ratio **0.429** (be
 ## Files
 
 - `CGPRR_Design_Note.pdf` — design and analysis for Parts B, C, D, F, and G; executive summary on page 1.
-- `CGPRR_Calculations.xlsx` — editable inputs and formula-driven capacity, load, cost, spare-capacity, and sensitivity calculations. The annual candidate CTC input is INR 10,00,000 as supplied by the candidate; review other blue input cells before using the estimates.
+- `CGPRR_Calculations.xlsx` — editable inputs and formula-driven capacity, load, cost, spare-capacity, and sensitivity calculations. The annual candidate CTC input is INR 0 as supplied by the candidate (unpaid AI Engineer Intern since June 2026); review other blue input cells before using the estimates.
 - `src/cgprr/`, `data/`, `scripts/`, `tests/` — prototype, fictional data, deterministic data generator, and unit tests.
 
 ## Important assumptions
