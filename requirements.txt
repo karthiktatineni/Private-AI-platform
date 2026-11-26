@@ -1,0 +1,4 @@
+numpy>=1.24
+scikit-learn>=1.3
+pytest>=7
+# mypy is optional; strict type check was not available in the build environment.

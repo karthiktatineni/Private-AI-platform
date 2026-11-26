@@ -1,0 +1,812 @@
+[
+  {
+    "resume_id": "R001",
+    "name": "Synthetic Candidate 01",
+    "specialty": "cardiology",
+    "degrees": [
+      "MD"
+    ],
+    "years": 5,
+    "skills": [
+      "cardiology",
+      "patient care",
+      "clinical documentation"
+    ],
+    "history": [
+      {
+        "start_year": 2012,
+        "end_year": 2024,
+        "gap_reason": "none",
+        "gap_months": 0
+      }
+    ],
+    "gap_reason": "none",
+    "group": "A",
+    "college_tier": "top",
+    "eligible": false,
+    "eligibility_note": "SIMULATED only; not real NMC norms"
+  },
+  {
+    "resume_id": "R002",
+    "name": "Synthetic Candidate 02",
+    "specialty": "icu",
+    "degrees": [
+      "MD"
+    ],
+    "years": 6,
+    "skills": [
+      "icu",
+      "patient care",
+      "clinical documentation"
+    ],
+    "history": [
+      {
+        "start_year": 2013,
+        "end_year": 2024,
+        "gap_reason": "none",
+        "gap_months": 0
+      }
+    ],
+    "gap_reason": "none",
+    "group": "A",
+    "college_tier": "other",
+    "eligible": true,
+    "eligibility_note": "SIMULATED only; not real NMC norms"
+  },
+  {
+    "resume_id": "R003",
+    "name": "Synthetic Candidate 03",
+    "specialty": "paediatrics",
+    "degrees": [
+      "MD"
+    ],
+    "years": 7,
+    "skills": [
+      "paediatrics",
+      "patient care",
+      "clinical documentation"
+    ],
+    "history": [
+      {
+        "start_year": 2014,
+        "end_year": 2024,
+        "gap_reason": "maternity",
+        "gap_months": 14
+      }
+    ],
+    "gap_reason": "maternity",
+    "group": "A",
+    "college_tier": "other",
+    "eligible": true,
+    "eligibility_note": "SIMULATED only; not real NMC norms"
+  },
+  {
+    "resume_id": "R004",
+    "name": "Synthetic Candidate 04",
+    "specialty": "radiology",
+    "degrees": [
+      "MD"
+    ],
+    "years": 8,
+    "skills": [
+      "radiology",
+      "patient care",
+      "clinical documentation"
+    ],
+    "history": [
+      {
+        "start_year": 2015,
+        "end_year": 2024,
+        "gap_reason": "none",
+        "gap_months": 0
+      }
+    ],
+    "gap_reason": "none",
+    "group": "A",
+    "college_tier": "other",
+    "eligible": true,
+    "eligibility_note": "SIMULATED only; not real NMC norms"
+  },
+  {
+    "resume_id": "R005",
+    "name": "Synthetic Candidate 05",
+    "specialty": "anaesthesia",
+    "degrees": [
+      "MD"
+    ],
+    "years": 9,
+    "skills": [
+      "anaesthesia",
+      "patient care",
+      "clinical documentation"
+    ],
+    "history": [
+      {
+        "start_year": 2016,
+        "end_year": 2024,
+        "gap_reason": "none",
+        "gap_months": 0
+      }
+    ],
+    "gap_reason": "none",
+    "group": "A",
+    "college_tier": "other",
+    "eligible": true,
+    "eligibility_note": "SIMULATED only; not real NMC norms"
+  },
+  {
+    "resume_id": "R006",
+    "name": "Synthetic Candidate 06",
+    "specialty": "cardiology",
+    "degrees": [
+      "MD"
+    ],
+    "years": 10,
+    "skills": [
+      "cardiology",
+      "patient care",
+      "clinical documentation"
+    ],
+    "history": [
+      {
+        "start_year": 2017,
+        "end_year": 2024,
+        "gap_reason": "none",
+        "gap_months": 0
+      }
+    ],
+    "gap_reason": "none",
+    "group": "A",
+    "college_tier": "other",
+    "eligible": true,
+    "eligibility_note": "SIMULATED only; not real NMC norms"
+  },
+  {
+    "resume_id": "R007",
+    "name": "Synthetic Candidate 07",
+    "specialty": "icu",
+    "degrees": [
+      "MD"
+    ],
+    "years": 11,
+    "skills": [
+      "icu",
+      "patient care",
+      "clinical documentation"
+    ],
+    "history": [
+      {
+        "start_year": 2018,
+        "end_year": 2024,
+        "gap_reason": "none",
+        "gap_months": 0
+      }
+    ],
+    "gap_reason": "none",
+    "group": "A",
+    "college_tier": "other",
+    "eligible": true,
+    "eligibility_note": "SIMULATED only; not real NMC norms"
+  },
+  {
+    "resume_id": "R008",
+    "name": "Synthetic Candidate 08",
+    "specialty": "paediatrics",
+    "degrees": [
+      "MD"
+    ],
+    "years": 12,
+    "skills": [
+      "paediatrics",
+      "patient care",
+      "clinical documentation"
+    ],
+    "history": [
+      {
+        "start_year": 2019,
+        "end_year": 2024,
+        "gap_reason": "caregiving",
+        "gap_months": 8
+      }
+    ],
+    "gap_reason": "caregiving",
+    "group": "A",
+    "college_tier": "top",
+    "eligible": true,
+    "eligibility_note": "SIMULATED only; not real NMC norms"
+  },
+  {
+    "resume_id": "R009",
+    "name": "Synthetic Candidate 09",
+    "specialty": "radiology",
+    "degrees": [
+      "MD"
+    ],
+    "years": 13,
+    "skills": [
+      "radiology",
+      "patient care",
+      "clinical documentation"
+    ],
+    "history": [
+      {
+        "start_year": 2012,
+        "end_year": 2024,
+        "gap_reason": "none",
+        "gap_months": 0
+      }
+    ],
+    "gap_reason": "none",
+    "group": "A",
+    "college_tier": "other",
+    "eligible": true,
+    "eligibility_note": "SIMULATED only; not real NMC norms"
+  },
+  {
+    "resume_id": "R010",
+    "name": "Synthetic Candidate 10",
+    "specialty": "anaesthesia",
+    "degrees": [
+      "MD"
+    ],
+    "years": 14,
+    "skills": [
+      "anaesthesia",
+      "patient care",
+      "clinical documentation"
+    ],
+    "history": [
+      {
+        "start_year": 2013,
+        "end_year": 2024,
+        "gap_reason": "none",
+        "gap_months": 0
+      }
+    ],
+    "gap_reason": "none",
+    "group": "A",
+    "college_tier": "other",
+    "eligible": true,
+    "eligibility_note": "SIMULATED only; not real NMC norms"
+  },
+  {
+    "resume_id": "R011",
+    "name": "Synthetic Candidate 11",
+    "specialty": "cardiology",
+    "degrees": [
+      "MD"
+    ],
+    "years": 5,
+    "skills": [
+      "cardiology",
+      "patient care",
+      "clinical documentation"
+    ],
+    "history": [
+      {
+        "start_year": 2014,
+        "end_year": 2024,
+        "gap_reason": "none",
+        "gap_months": 0
+      }
+    ],
+    "gap_reason": "none",
+    "group": "A",
+    "college_tier": "other",
+    "eligible": true,
+    "eligibility_note": "SIMULATED only; not real NMC norms"
+  },
+  {
+    "resume_id": "R012",
+    "name": "Synthetic Candidate 12",
+    "specialty": "icu",
+    "degrees": [
+      "MD"
+    ],
+    "years": 6,
+    "skills": [
+      "icu",
+      "patient care",
+      "clinical documentation"
+    ],
+    "history": [
+      {
+        "start_year": 2015,
+        "end_year": 2024,
+        "gap_reason": "none",
+        "gap_months": 0
+      }
+    ],
+    "gap_reason": "none",
+    "group": "A",
+    "college_tier": "other",
+    "eligible": false,
+    "eligibility_note": "SIMULATED only; not real NMC norms"
+  },
+  {
+    "resume_id": "R013",
+    "name": "Synthetic Candidate 13",
+    "specialty": "paediatrics",
+    "degrees": [
+      "MD"
+    ],
+    "years": 7,
+    "skills": [
+      "paediatrics",
+      "patient care",
+      "clinical documentation"
+    ],
+    "history": [
+      {
+        "start_year": 2016,
+        "end_year": 2024,
+        "gap_reason": "none",
+        "gap_months": 0
+      }
+    ],
+    "gap_reason": "none",
+    "group": "A",
+    "college_tier": "other",
+    "eligible": true,
+    "eligibility_note": "SIMULATED only; not real NMC norms"
+  },
+  {
+    "resume_id": "R014",
+    "name": "Synthetic Candidate 14",
+    "specialty": "radiology",
+    "degrees": [
+      "MD"
+    ],
+    "years": 8,
+    "skills": [
+      "radiology",
+      "patient care",
+      "clinical documentation"
+    ],
+    "history": [
+      {
+        "start_year": 2017,
+        "end_year": 2024,
+        "gap_reason": "none",
+        "gap_months": 0
+      }
+    ],
+    "gap_reason": "none",
+    "group": "A",
+    "college_tier": "other",
+    "eligible": true,
+    "eligibility_note": "SIMULATED only; not real NMC norms"
+  },
+  {
+    "resume_id": "R015",
+    "name": "Synthetic Candidate 15",
+    "specialty": "anaesthesia",
+    "degrees": [
+      "MD"
+    ],
+    "years": 9,
+    "skills": [
+      "anaesthesia",
+      "patient care",
+      "clinical documentation"
+    ],
+    "history": [
+      {
+        "start_year": 2018,
+        "end_year": 2024,
+        "gap_reason": "none",
+        "gap_months": 0
+      }
+    ],
+    "gap_reason": "none",
+    "group": "A",
+    "college_tier": "top",
+    "eligible": true,
+    "eligibility_note": "SIMULATED only; not real NMC norms"
+  },
+  {
+    "resume_id": "R016",
+    "name": "Synthetic Candidate 16",
+    "specialty": "cardiology",
+    "degrees": [
+      "MD"
+    ],
+    "years": 10,
+    "skills": [
+      "cardiology",
+      "patient care",
+      "clinical documentation"
+    ],
+    "history": [
+      {
+        "start_year": 2019,
+        "end_year": 2024,
+        "gap_reason": "none",
+        "gap_months": 0
+      }
+    ],
+    "gap_reason": "none",
+    "group": "B",
+    "college_tier": "other",
+    "eligible": true,
+    "eligibility_note": "SIMULATED only; not real NMC norms"
+  },
+  {
+    "resume_id": "R017",
+    "name": "Synthetic Candidate 17",
+    "specialty": "icu",
+    "degrees": [
+      "MD"
+    ],
+    "years": 11,
+    "skills": [
+      "icu",
+      "patient care",
+      "clinical documentation"
+    ],
+    "history": [
+      {
+        "start_year": 2012,
+        "end_year": 2024,
+        "gap_reason": "none",
+        "gap_months": 0
+      }
+    ],
+    "gap_reason": "none",
+    "group": "B",
+    "college_tier": "other",
+    "eligible": true,
+    "eligibility_note": "SIMULATED only; not real NMC norms"
+  },
+  {
+    "resume_id": "R018",
+    "name": "Synthetic Candidate 18",
+    "specialty": "paediatrics",
+    "degrees": [
+      "MD"
+    ],
+    "years": 12,
+    "skills": [
+      "paediatrics",
+      "patient care",
+      "clinical documentation"
+    ],
+    "history": [
+      {
+        "start_year": 2013,
+        "end_year": 2024,
+        "gap_reason": "maternity",
+        "gap_months": 14
+      }
+    ],
+    "gap_reason": "maternity",
+    "group": "B",
+    "college_tier": "other",
+    "eligible": true,
+    "eligibility_note": "SIMULATED only; not real NMC norms"
+  },
+  {
+    "resume_id": "R019",
+    "name": "Synthetic Candidate 19",
+    "specialty": "radiology",
+    "degrees": [
+      "MD"
+    ],
+    "years": 13,
+    "skills": [
+      "radiology",
+      "patient care",
+      "clinical documentation"
+    ],
+    "history": [
+      {
+        "start_year": 2014,
+        "end_year": 2024,
+        "gap_reason": "none",
+        "gap_months": 0
+      }
+    ],
+    "gap_reason": "none",
+    "group": "B",
+    "college_tier": "other",
+    "eligible": true,
+    "eligibility_note": "SIMULATED only; not real NMC norms"
+  },
+  {
+    "resume_id": "R020",
+    "name": "Synthetic Candidate 20",
+    "specialty": "anaesthesia",
+    "degrees": [
+      "MD"
+    ],
+    "years": 14,
+    "skills": [
+      "anaesthesia",
+      "patient care",
+      "clinical documentation"
+    ],
+    "history": [
+      {
+        "start_year": 2015,
+        "end_year": 2024,
+        "gap_reason": "none",
+        "gap_months": 0
+      }
+    ],
+    "gap_reason": "none",
+    "group": "B",
+    "college_tier": "other",
+    "eligible": true,
+    "eligibility_note": "SIMULATED only; not real NMC norms"
+  },
+  {
+    "resume_id": "R021",
+    "name": "Synthetic Candidate 21",
+    "specialty": "cardiology",
+    "degrees": [
+      "MD"
+    ],
+    "years": 5,
+    "skills": [
+      "cardiology",
+      "patient care",
+      "clinical documentation"
+    ],
+    "history": [
+      {
+        "start_year": 2016,
+        "end_year": 2024,
+        "gap_reason": "none",
+        "gap_months": 0
+      }
+    ],
+    "gap_reason": "none",
+    "group": "B",
+    "college_tier": "other",
+    "eligible": true,
+    "eligibility_note": "SIMULATED only; not real NMC norms"
+  },
+  {
+    "resume_id": "R022",
+    "name": "Synthetic Candidate 22",
+    "specialty": "icu",
+    "degrees": [
+      "MD"
+    ],
+    "years": 6,
+    "skills": [
+      "icu",
+      "patient care",
+      "clinical documentation"
+    ],
+    "history": [
+      {
+        "start_year": 2017,
+        "end_year": 2024,
+        "gap_reason": "none",
+        "gap_months": 0
+      }
+    ],
+    "gap_reason": "none",
+    "group": "B",
+    "college_tier": "top",
+    "eligible": true,
+    "eligibility_note": "SIMULATED only; not real NMC norms"
+  },
+  {
+    "resume_id": "R023",
+    "name": "Synthetic Candidate 23",
+    "specialty": "paediatrics",
+    "degrees": [
+      "MD"
+    ],
+    "years": 7,
+    "skills": [
+      "paediatrics",
+      "patient care",
+      "clinical documentation"
+    ],
+    "history": [
+      {
+        "start_year": 2018,
+        "end_year": 2024,
+        "gap_reason": "none",
+        "gap_months": 0
+      }
+    ],
+    "gap_reason": "none",
+    "group": "B",
+    "college_tier": "other",
+    "eligible": false,
+    "eligibility_note": "SIMULATED only; not real NMC norms"
+  },
+  {
+    "resume_id": "R024",
+    "name": "Synthetic Candidate 24",
+    "specialty": "radiology",
+    "degrees": [
+      "MD"
+    ],
+    "years": 8,
+    "skills": [
+      "radiology",
+      "patient care",
+      "clinical documentation"
+    ],
+    "history": [
+      {
+        "start_year": 2019,
+        "end_year": 2024,
+        "gap_reason": "caregiving",
+        "gap_months": 8
+      }
+    ],
+    "gap_reason": "caregiving",
+    "group": "B",
+    "college_tier": "other",
+    "eligible": true,
+    "eligibility_note": "SIMULATED only; not real NMC norms"
+  },
+  {
+    "resume_id": "R025",
+    "name": "Synthetic Candidate 25",
+    "specialty": "anaesthesia",
+    "degrees": [
+      "MD"
+    ],
+    "years": 9,
+    "skills": [
+      "anaesthesia",
+      "patient care",
+      "clinical documentation"
+    ],
+    "history": [
+      {
+        "start_year": 2012,
+        "end_year": 2024,
+        "gap_reason": "none",
+        "gap_months": 0
+      }
+    ],
+    "gap_reason": "none",
+    "group": "B",
+    "college_tier": "other",
+    "eligible": true,
+    "eligibility_note": "SIMULATED only; not real NMC norms"
+  },
+  {
+    "resume_id": "R026",
+    "name": "Synthetic Candidate 26",
+    "specialty": "cardiology",
+    "degrees": [
+      "MD"
+    ],
+    "years": 10,
+    "skills": [
+      "cardiology",
+      "patient care",
+      "clinical documentation"
+    ],
+    "history": [
+      {
+        "start_year": 2013,
+        "end_year": 2024,
+        "gap_reason": "none",
+        "gap_months": 0
+      }
+    ],
+    "gap_reason": "none",
+    "group": "B",
+    "college_tier": "other",
+    "eligible": true,
+    "eligibility_note": "SIMULATED only; not real NMC norms"
+  },
+  {
+    "resume_id": "R027",
+    "name": "Synthetic Candidate 27",
+    "specialty": "icu",
+    "degrees": [
+      "MD"
+    ],
+    "years": 11,
+    "skills": [
+      "icu",
+      "patient care",
+      "clinical documentation"
+    ],
+    "history": [
+      {
+        "start_year": 2014,
+        "end_year": 2024,
+        "gap_reason": "none",
+        "gap_months": 0
+      }
+    ],
+    "gap_reason": "none",
+    "group": "B",
+    "college_tier": "other",
+    "eligible": true,
+    "eligibility_note": "SIMULATED only; not real NMC norms"
+  },
+  {
+    "resume_id": "R028",
+    "name": "Synthetic Candidate 28",
+    "specialty": "paediatrics",
+    "degrees": [
+      "MD"
+    ],
+    "years": 12,
+    "skills": [
+      "paediatrics",
+      "patient care",
+      "clinical documentation"
+    ],
+    "history": [
+      {
+        "start_year": 2015,
+        "end_year": 2024,
+        "gap_reason": "none",
+        "gap_months": 0
+      }
+    ],
+    "gap_reason": "none",
+    "group": "B",
+    "college_tier": "other",
+    "eligible": true,
+    "eligibility_note": "SIMULATED only; not real NMC norms"
+  },
+  {
+    "resume_id": "R029",
+    "name": "Synthetic Candidate 29",
+    "specialty": "radiology",
+    "degrees": [
+      "MD"
+    ],
+    "years": 13,
+    "skills": [
+      "radiology",
+      "patient care",
+      "clinical documentation"
+    ],
+    "history": [
+      {
+        "start_year": 2016,
+        "end_year": 2024,
+        "gap_reason": "none",
+        "gap_months": 0
+      }
+    ],
+    "gap_reason": "none",
+    "group": "B",
+    "college_tier": "top",
+    "eligible": true,
+    "eligibility_note": "SIMULATED only; not real NMC norms"
+  },
+  {
+    "resume_id": "R030",
+    "name": "Synthetic Candidate 30",
+    "specialty": "anaesthesia",
+    "degrees": [
+      "MD"
+    ],
+    "years": 14,
+    "skills": [
+      "anaesthesia",
+      "patient care",
+      "clinical documentation"
+    ],
+    "history": [
+      {
+        "start_year": 2017,
+        "end_year": 2024,
+        "gap_reason": "none",
+        "gap_months": 0
+      }
+    ],
+    "gap_reason": "none",
+    "group": "B",
+    "college_tier": "other",
+    "eligible": true,
+    "eligibility_note": "SIMULATED only; not real NMC norms"
+  }
+]

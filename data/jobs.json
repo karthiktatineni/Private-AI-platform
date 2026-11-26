@@ -1,0 +1,52 @@
+[
+  {
+    "job_id": "J01",
+    "title": "Synthetic cardiology role",
+    "specialty": "cardiology",
+    "required_years": 4,
+    "skills": [
+      "cardiology",
+      "patient care"
+    ]
+  },
+  {
+    "job_id": "J02",
+    "title": "Synthetic icu role",
+    "specialty": "icu",
+    "required_years": 5,
+    "skills": [
+      "icu",
+      "patient care"
+    ]
+  },
+  {
+    "job_id": "J03",
+    "title": "Synthetic paediatrics role",
+    "specialty": "paediatrics",
+    "required_years": 6,
+    "skills": [
+      "paediatrics",
+      "patient care"
+    ]
+  },
+  {
+    "job_id": "J04",
+    "title": "Synthetic radiology role",
+    "specialty": "radiology",
+    "required_years": 4,
+    "skills": [
+      "radiology",
+      "patient care"
+    ]
+  },
+  {
+    "job_id": "J05",
+    "title": "Synthetic anaesthesia role",
+    "specialty": "anaesthesia",
+    "required_years": 5,
+    "skills": [
+      "anaesthesia",
+      "patient care"
+    ]
+  }
+]
