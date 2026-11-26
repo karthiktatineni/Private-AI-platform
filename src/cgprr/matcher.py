@@ -30,3 +30,7 @@ def rank(resumes:list[dict],job:dict,fair:bool=True)->list[dict]:
     eligible_rows=sorted((row for row in out if row["eligible"]),key=order,reverse=True)
     ineligible_rows=sorted((row for row in out if not row["eligible"]),key=order,reverse=True)
     return eligible_rows+ineligible_rows
+
+def rank_all(resumes:list[dict],jobs:list[dict])->list[tuple[dict,list[dict]]]:
+    """Return a complete candidate ranking for every supplied job."""
+    return [(job,rank(resumes,job,True)) for job in jobs]

@@ -4,7 +4,7 @@ Part E is an offline prototype with synthetic fixtures and tests. The submission
 
 ## Run it
 
-Tested with Python 3.14.6. Install the pinned open-source dependencies from `requirements.txt` if needed, then run **`python run_demo.py`** from this folder. That single command runs the test suite first and stops on failure, then runs the QA demo, evaluation, resume matcher and fairness report. Runtime makes no network calls and uses no paid API. `python calc/capacity.py --help` shows the separate capacity model's live-planning flags.
+Tested with Python 3.14.6. Install the pinned open-source dependencies from `requirements.txt` if needed, then run **`python run_demo.py`** from this folder. It runs tests first, then QA/evaluation and complete 30-profile rankings for all five jobs, with scores, explanations and fairness results. Runtime makes no network calls and uses no paid API. `python calc/capacity.py --help` shows the capacity model's live-planning flags.
 
 ## What is implemented and what is stubbed
 
@@ -16,7 +16,7 @@ Tested with Python 3.14.6. Install the pinned open-source dependencies from `req
 
 The primary set contains 40 questions: recall@5 **1.000**, MRR **1.000**, citation precision **1.000**, numeric faithfulness **0.000 unguarded / 1.000 guarded**, and refusal accuracy **1.000**. These are scores on this fixture, not production guarantees. Primary answerable-source recall by language: English n=16 **1.000**, Hindi n=10 **1.000**, Bengali n=6 **1.000**.
 
-A separately authored 36-question stress set is small and synthetic: Hindi n=10 **1.000**, Bengali n=9 **1.000**, mixed-language n=7 **1.000**. The matcher fixture reports an impact ratio of **0.269** (below its proposed 0.80 screen) and maternity-gap score delta **0.0**. This diagnostic does not establish real-world fairness. A derived hostel-fee change is deliberately refused because provenance-carrying arithmetic has not been implemented.
+A separately authored 36-question stress set is small and synthetic: Hindi n=10 **1.000**, Bengali n=9 **1.000**, mixed-language n=7 **1.000**. Across five jobs, macro-averaged top-10 impact ratio is **0.378** (below the proposed 0.80 screen); maternity-gap score delta is **0.0**. This small synthetic diagnostic is not evidence of real-world fairness. A derived hostel-fee change is refused because provenance-carrying arithmetic is not implemented.
 
 ## Next two weeks
 

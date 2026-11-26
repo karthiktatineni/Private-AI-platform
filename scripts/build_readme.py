@@ -18,7 +18,7 @@ Part E is an offline prototype with synthetic fixtures and tests. The submission
 
 ## Run it
 
-Tested with Python 3.14.6. Install the pinned open-source dependencies from `requirements.txt` if needed, then run **`python run_demo.py`** from this folder. That single command runs the test suite first and stops on failure, then runs the QA demo, evaluation, resume matcher and fairness report. Runtime makes no network calls and uses no paid API. `python calc/capacity.py --help` shows the separate capacity model's live-planning flags.
+Tested with Python 3.14.6. Install the pinned open-source dependencies from `requirements.txt` if needed, then run **`python run_demo.py`** from this folder. It runs tests first, then QA/evaluation and complete 30-profile rankings for all five jobs, with scores, explanations and fairness results. Runtime makes no network calls and uses no paid API. `python calc/capacity.py --help` shows the capacity model's live-planning flags.
 
 ## What is implemented and what is stubbed
 
@@ -30,7 +30,7 @@ Tested with Python 3.14.6. Install the pinned open-source dependencies from `req
 
 The primary set contains {metrics['question_count']} questions: recall@5 **{m['recall@5']:.3f}**, MRR **{m['MRR']:.3f}**, citation precision **{m['citation_precision']:.3f}**, numeric faithfulness **{m['numeric_faithfulness_guard_off']:.3f} unguarded / {m['numeric_faithfulness_guard_on']:.3f} guarded**, and refusal accuracy **{m['refusal_accuracy']:.3f}**. These are scores on this fixture, not production guarantees. Primary answerable-source recall by language: English n={primary['en']['n']} **{primary['en']['recall@5']:.3f}**, Hindi n={primary['hi']['n']} **{primary['hi']['recall@5']:.3f}**, Bengali n={primary['bn']['n']} **{primary['bn']['recall@5']:.3f}**.
 
-A separately authored {metrics['stress']['question_count']}-question stress set is small and synthetic: Hindi n={stress['hi']['n']} **{stress['hi']['recall@5']:.3f}**, Bengali n={stress['bn']['n']} **{stress['bn']['recall@5']:.3f}**, mixed-language n={stress['mixed']['n']} **{stress['mixed']['recall@5']:.3f}**. The matcher fixture reports an impact ratio of **{fairness['impact_ratio']:.3f}** (below its proposed 0.80 screen) and maternity-gap score delta **{fairness['maternity_score_delta']:.1f}**. This diagnostic does not establish real-world fairness. A derived hostel-fee change is deliberately refused because provenance-carrying arithmetic has not been implemented.
+A separately authored {metrics['stress']['question_count']}-question stress set is small and synthetic: Hindi n={stress['hi']['n']} **{stress['hi']['recall@5']:.3f}**, Bengali n={stress['bn']['n']} **{stress['bn']['recall@5']:.3f}**, mixed-language n={stress['mixed']['n']} **{stress['mixed']['recall@5']:.3f}**. Across five jobs, macro-averaged top-10 impact ratio is **{fairness['impact_ratio']:.3f}** (below the proposed 0.80 screen); maternity-gap score delta is **{fairness['maternity_score_delta']:.1f}**. This small synthetic diagnostic is not evidence of real-world fairness. A derived hostel-fee change is refused because provenance-carrying arithmetic is not implemented.
 
 ## Next two weeks
 

@@ -13,3 +13,22 @@ def fairness_report(resumes:list[dict],job:dict)->dict:
     return {"selection_rates":rates,"impact_ratio":ratio,"passes_0_8":ratio>=.8,"exposure_top10":selected,
             "college_tier_rates":tiers,"maternity_score_delta":delta,
             "eligible_population":len(eligible_resumes),"top_k_eligible":len(top)}
+
+def fairness_report_all(resumes:list[dict],jobs:list[dict])->dict:
+    """Summarize per-job fairness diagnostics using equal weight per synthetic job."""
+    if not jobs:
+        raise ValueError("at least one job is required")
+    per_job={job["job_id"]:fairness_report(resumes,job) for job in jobs}
+    count=len(per_job)
+    groups=("A","B")
+    tiers=("top","other")
+    rates={g:sum(report["selection_rates"][g] for report in per_job.values())/count for g in groups}
+    tier_rates={g:sum(report["college_tier_rates"][g] for report in per_job.values())/count for g in tiers}
+    ratio=min(rates.values())/max(rates.values()) if max(rates.values()) else 1
+    exposure={g:sum(report["exposure_top10"][g] for report in per_job.values()) for g in groups}
+    delta=max(abs(report["maternity_score_delta"]) for report in per_job.values())
+    return {"selection_rates":rates,"impact_ratio":ratio,"passes_0_8":ratio>=.8,
+            "exposure_top10":exposure,"college_tier_rates":tier_rates,
+            "maternity_score_delta":delta,"eligible_population":per_job[next(iter(per_job))]["eligible_population"],
+            "top_k_eligible":sum(report["top_k_eligible"] for report in per_job.values()),
+            "jobs_evaluated":count,"per_job":per_job}

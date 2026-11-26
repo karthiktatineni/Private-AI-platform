@@ -9,8 +9,8 @@ sys.path.insert(0,str(ROOT/"src"))
 from cgprr.corpus import load_docs
 from cgprr.qa import QA
 from cgprr.evaluate import run
-from cgprr.matcher import rank
-from cgprr.fairness import fairness_report
+from cgprr.matcher import rank_all
+from cgprr.fairness import fairness_report_all
 
 def main()->None:
     parser=argparse.ArgumentParser(description="Run the local test suite and offline demo.")
@@ -28,15 +28,17 @@ def main()->None:
         result=qa.answer(question); print(f"Q: {question}\nA: {result['answer']} [{', '.join(result['citations']) or 'no citation'}]")
     print("\nEvaluation (real run):"); run()
     resumes=json.loads((ROOT/"data/resumes.json").read_text(encoding="utf-8")); jobs=json.loads((ROOT/"data/jobs.json").read_text(encoding="utf-8"))
-    ranked=rank(resumes,jobs[0])
-    print("\nEligible matcher sample:")
-    for item in [row for row in ranked if row["eligible"]][:3]:
-        print(f"{item['resume_id']} {item['score']:.3f}: {item['explanation'].replace(chr(10),' | ')}")
-    print("\nIneligible candidates (simulated rule; human review required):")
-    for item in [row for row in ranked if not row["eligible"]]:
-        print(f"{item['resume_id']} {item['score']:.3f} | {item['flag']} | {item['explanation'].replace(chr(10),' | ')}")
-    fairness=fairness_report(resumes,jobs[0])
+    rankings=rank_all(resumes,jobs)
+    print(f"\nResume matcher: {len(resumes)} synthetic profiles ranked for {len(rankings)} jobs.")
+    for job,ranked in rankings:
+        print(f"\n{job['job_id']} - {job['title']}")
+        for position,item in enumerate(ranked,1):
+            print(f"{position:02d}. {item['resume_id']} {item['score']:.3f} | {item['flag']}")
+            print(f"    {item['explanation'].replace(chr(10),chr(10)+'    ')}")
+    fairness=fairness_report_all(resumes,jobs)
     build=ROOT/"build"; build.mkdir(exist_ok=True)
     (build/"fairness.json").write_text(json.dumps(fairness,indent=2,sort_keys=True)+"\n",encoding="utf-8")
-    print("Fairness report:",json.dumps(fairness,sort_keys=True))
+    print("\nFairness report (macro-average across all jobs):",json.dumps({k:v for k,v in fairness.items() if k!="per_job"},sort_keys=True))
+    for job_id,report in fairness["per_job"].items():
+        print(f"{job_id} fairness:",json.dumps(report,sort_keys=True))
 if __name__=="__main__": main()

@@ -223,7 +223,7 @@ def build(output: Path) -> None:
     boundary = [
         [para("<b>Implemented in Part E</b>", styles["table_bold"]),
          para("<b>Proposed for a production system</b>", styles["table_bold"])],
-        [para("Synthetic JSONL; BM25 plus character n-gram TF-IDF/SVD with reciprocal-rank fusion; state/session filters; numeric guard; structured-JSON matcher; fairness report.", styles["small"]),
+        [para("Synthetic JSONL; BM25 plus character n-gram TF-IDF/SVD fusion; state/session filters; numeric guard; 30-profile × 5-job matcher; fairness report.", styles["small"]),
          para("OCR and PDF/table ingestion; reviewed source/version lifecycle; deletion controls; model serving; monitoring, load tests and operating runbooks.", styles["small"])],
     ]
     bt = Table(boundary, colWidths=[85 * mm, 85 * mm])
@@ -248,7 +248,10 @@ def build(output: Path) -> None:
             "The result-day estimate exceeds one- and two-GPU capacity; use a waiting room, cached answers and direct fact lookup until a load test supports a larger plan.",
             styles["small"],
         ),
-        para("Decision requested: approve a source-first scope and two counsellors to label test questions. Decide on a second GPU only after the week-11 load test. Do not send personal data to an outside AI service.", styles["small"]),
+        para(
+            "<b>G2 — One correction for the founder:</b> the one-GPU launch assumption is not supported for result day; the modeled load is 4.17 Model M card-equivalents at the 70% target. I would explain the gap plainly, use a queued/cached/fact-lookup fallback and defer a second-GPU purchase until measured load testing. <b>Decision:</b> approve a source-first scope and two counsellors to label questions; keep personal data inside the controlled environment.",
+            styles["small"],
+        ),
         PageBreak(),
     ]
 
@@ -328,7 +331,26 @@ def build(output: Path) -> None:
         ("TOPPADDING", (0, 0), (-1, -1), 6),
         ("BOTTOMPADDING", (0, 0), (-1, -1), 6),
     ]))
-    story += [st, Spacer(1, 3 * mm), para("What the 40-question run measured", styles["h2"])]
+    roman_rows = [
+        [para(x, styles["table_head"]) for x in ["Approach", "Expected recall@5", "Latency / trade-off"]],
+        ["Current: BM25 + character n-gram TF-IDF/SVD fusion", "Baseline; strong lexical overlap, but spelling variants can still miss.", "Low CPU cost; measured prototype baseline."],
+        ["Roman-script normalization before hybrid search", "Likely helps Hindi/Bengali transliteration variants; test ambiguous spellings.", "Small CPU normalization cost."],
+        ["Multilingual dense embeddings + cross-encoder reranker", "Likely improves semantic and code-mixed recall; verify on labelled data.", "More memory and per-query compute; higher latency."],
+    ]
+    roman_table = make_table(roman_rows, [52 * mm, 65 * mm, 53 * mm], font_size=6.5)
+    roman_table.setStyle(TableStyle([
+        ("TOPPADDING", (0, 0), (-1, -1), 2.5),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 2.5),
+    ]))
+    story += [
+        st,
+        Spacer(1, 2 * mm),
+        para("C2 / Roman-script options (qualitative expectations)", styles["h2"]),
+        roman_table,
+        para("These are hypotheses, not a paired benchmark. The prototype's 1.000 recall is measured only on its synthetic test set and does not show that one approach beats another.", styles["tiny"]),
+        Spacer(1, 2 * mm),
+        para("What the 40-question run measured", styles["h2"]),
+    ]
     metric_rows = [
         [para(x, styles["table_head"]) for x in ["Measure", "Observed", "What it means here"]],
         ["Recall@5", f"{metric(metrics, 'recall@5'):.3f}", "Expected source appears in the first five results on answerable questions with gold sources."],
@@ -338,13 +360,12 @@ def build(output: Path) -> None:
         ["Refusal accuracy", f"{metric(metrics, 'refusal_accuracy'):.3f}", "Binary agreement with the answerable/unanswerable labels on this small set."],
     ]
     story += [make_table(metric_rows, [36 * mm, 43 * mm, 91 * mm], font_size=7.2)]
-    subgroup_rows = [[para(x, styles["table_head"]) for x in ["Synthetic set / language", "Answerable n", "Recall@5"]]]
-    for label, groups in [("Primary 40-question set", metrics["primary_subgroups"]),
-                          ("Stress 36-question set", metrics["stress"]["subgroups"])]:
-        for language, values in sorted(groups.items()):
-            subgroup_rows.append([f"{label} / {language}", str(values["n"]), f"{values['recall@5']:.3f}"])
-    story += [Spacer(1, 2 * mm), para("Recall by language (synthetic small samples)", styles["h2"]),
-              make_table(subgroup_rows, [90 * mm, 36 * mm, 44 * mm], font_size=7.0)]
+    primary = metrics["primary_subgroups"]
+    stress = metrics["stress"]["subgroups"]
+    primary_text = "; ".join(f"{lang} n={v['n']} {v['recall@5']:.3f}" for lang, v in sorted(primary.items()))
+    stress_text = "; ".join(f"{lang} n={v['n']} {v['recall@5']:.3f}" for lang, v in sorted(stress.items()))
+    story += [Spacer(1, 2 * mm), para("Recall by language (small synthetic samples)", styles["h2"]),
+              para(f"Primary: {primary_text}. Stress: {stress_text}.", styles["small"])]
     story += [
         Spacer(1, 3 * mm),
         para(
@@ -354,15 +375,24 @@ def build(output: Path) -> None:
         ),
         para("Known limitation and release test", styles["h2"]),
         para(
-            "The demo refuses a question asking how much a hostel fee increased. It can retrieve both source values but does not yet calculate their difference "
-            "with provenance. A provenance-carrying calculator step showing both inputs and the subtraction is the missing component. "
-            "Two counsellors should independently label at least 500 questions; launch checks include 90% overall top-five recall, 85% on Roman Hindi/Bengali, "
-            "98% citation precision, 100% supported numbers, 95% refusal accuracy, zero stale-session citations, and p95 latency within the agreed targets.",
+            "The demo refuses a hostel-fee change: it finds both source values but provenance-carrying subtraction is not implemented. Before a pilot, two counsellors "
+            "should label at least 500 questions. Gates: 90% overall recall@5, 85% Roman Hindi/Bengali, 98% citation precision, 100% numeric support, 95% refusal "
+            "accuracy, no stale-session citations and p95 within target.",
             styles["small"],
         ),
         para(
-            "Current retrieval uses character n-gram TF-IDF plus SVD; no pretrained embedding or language model. The answer generator is deterministic extractive logic. "
-            "PDF/OCR/table ingestion, source approval and version retirement are proposed components, not implemented features.",
+            "The prototype uses character n-gram TF-IDF/SVD and deterministic extraction; OCR, source approval and version retirement are not implemented.",
+            styles["small"],
+        ),
+        para("C4 / Do not guess when evidence is missing", styles["h2"]),
+        para(
+            "Do not give a “closest” guess when a source is missing or uncertain. A wrong figure can prompt a family to pay, borrow or reject a valid option. "
+            "In Incident 1, the Haryana bond source says INR 10 lakh, while the answer gives INR 5 lakh from another state. The INR 5 lakh gap is potential "
+            "decision exposure, not a reported loss. NEET.info’s response cost is not supplied. For illustration, assume four staff hours to verify the source, "
+            "contact the family, correct the answer and log the incident. Using the case’s INR 55,000 monthly junior salary and an assumed 173 work hours/month, "
+            "direct staff time costs about INR 1,272. This excludes counsel, refunds, lost trust and business; the case does not price them. Guessing hides "
+            "uncertainty and could trigger costly action immediately. Verify state, college, quota and session; cite only a matching source, otherwise refuse or "
+            "route to a counsellor.",
             styles["small"],
         ),
         PageBreak(),
@@ -388,14 +418,22 @@ def build(output: Path) -> None:
         delta = fairness["maternity_score_delta"]
         fair_rows = [
             [para(x, styles["table_head"]) for x in ["Diagnostic", "Observed", "Interpretation"]],
-            ["Group A vs B selection rate", f"{pct(rates['A'])} vs {pct(rates['B'])}", "Synthetic test only; this difference does not establish cause."],
-            ["Impact ratio", f"{impact:.3f}", "Below the proposed 0.80 screen; inspect the sample and ranking behavior."],
+            ["Group A vs B top-10 rate", f"{pct(rates['A'])} vs {pct(rates['B'])}", "Macro-average across five synthetic jobs; not causal evidence."],
+            ["Impact ratio", f"{impact:.3f}", "Below the proposed 0.80 review screen; inspect per-job results."],
             ["Maternity-gap score delta", f"{delta:.1f}", "Must remain exactly 0.0; unit test checks that gap length is excluded."],
             ["College-tier selection rate", f"{pct(fairness['college_tier_rates']['top'])} top / {pct(fairness['college_tier_rates']['other'])} other", "A small diagnostic, not proof of parity or discrimination."],
+            ["Jobs evaluated", str(fairness.get("jobs_evaluated", 1)), "One ranking per synthetic job; group labels do not enter the score."],
         ]
-        story += [make_table(fair_rows, [48 * mm, 47 * mm, 75 * mm])]
+        story += [make_table(fair_rows, [48 * mm, 47 * mm, 75 * mm], font_size=7.2)]
     else:
         story += [callout("Fairness output is not present in build/fairness.json. The report does not invent a value; regenerate the demo and fairness output.", styles, PALE_BLUE)]
+    story += [
+        para("D2 / Case disparity and two fixes", styles["h2"]),
+        para(
+            "Case Exhibit 4 shows women at 27% of the top 10 versus 41% of the pool (0.66 representation ratio), and top-college candidates at 58% versus 19% (3.05×). These are exposure differences, not proof of cause. <b>Fix 1:</b> exclude college prestige and gap duration; score verified, job-related skills, eligibility and experience. <b>Fix 2:</b> have recruiters review job-by-job top-10 false negatives, then recalibrate the job criteria. Keep group labels out of ranking; use restricted audit data only where lawful, and investigate any selection-rate ratio below the proposed 0.80 review screen.",
+            styles["small"],
+        ),
+    ]
     story += [
         Spacer(1, 3 * mm),
         para("Controls for a real review process", styles["h2"]),
@@ -412,7 +450,7 @@ def build(output: Path) -> None:
             styles["body"],
         ),
         callout(
-            "<b>Human decision remains essential.</b> Thirty fictional profiles and one example job are too small to validate a hiring tool. "
+            "<b>Human decision remains essential.</b> Thirty fictional profiles across five example jobs are too small to validate a hiring tool. "
             "The report is a diagnostic for the synthetic fixture, not evidence of fairness in actual hiring.",
             styles,
             PALE_BLUE,
@@ -512,6 +550,13 @@ def build(output: Path) -> None:
     ms_rows += [[w, dates, action] for w, dates, action in milestones]
     story += [make_table(ms_rows, [15 * mm, 39 * mm, 116 * mm], font_size=7.0), Spacer(1, 2 * mm)]
     story += [
+        para("F3 / Three biggest risks", styles["h2"]),
+        para(
+            "1. Stale or mis-scoped fee/bond sources — counsellor approval, session hard-filters and a source-retirement audit. "
+            "2. Result-day overload — replay peak traffic and use a queue, cache and fact-lookup fallback; do not launch if p95 fails. "
+            "3. Privacy or ranking harm — rehearse deletion and access controls, review per-job fairness and pause unresolved adverse cases.",
+            styles["tiny"],
+        ),
         para("Go / no-go", styles["h2"]),
         para(
             "Proceed only if the reviewed gold set meets the page 3 quality gates, no stale-session citations appear, p95 targets pass under replay, "
