@@ -1,169 +1,2437 @@
-%PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%PDF-1.3
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Count 6
+/Kids [ 3 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R ]
+/Type /Pages
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Contents 4 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
 >>
 endobj
 4 0 obj
 <<
-/Contents 13 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 12 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/Length 8216
 >>
+stream
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+q
+0.847059 0.878431 0.901961 RG
+n
+39.6 34.56 m
+555.6756 34.56 l
+S
+BT
+/F1 7 Tf
+8.4 TL
+ET
+0.345098 0.415686 0.458824 rg
+BT
+1 0 0 1 40.32 22.32 Tm
+(CGPRR AI Developer case \174 constructed data unless stated \174 26 Nov 2026) Tj
+T*
+ET
+BT
+1 0 0 1 541.3336 22.32 Tm
+(1 \057 6) Tj
+T*
+ET
+Q
+q
+1 0 0 1 45.6 791.4898 cm
+q
+0.031373 0.494118 0.545098 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 10 Tf
+12 TL
+(CGPRR \057 WEAI LABS \174 DECISION NOTE) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 762.4898 cm
+q
+0.070588 0.203922 0.301961 rg
+BT
+1 0 0 1 0 3 Tm
+/F2 23 Tf
+26 TL
+5.374295 0 Td
+(Private AI platform for counselling and hiring) Tj
+T*
+-5.374295 0 Td
+ET
+Q
+Q
+q
+1 0 0 1 45.6 742.9898 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2.7 Tm
+/F1 8.8 Tf
+11.5 TL
+(IIT Delhi systems case \174 Rajarhat\054 Kolkata \174 26 November 2026) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 725.9898 cm
+q
+0.031373 0.494118 0.545098 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 10 Tf
+12 TL
+(EXECUTIVE SUMMARY) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 685.4898 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 25.7 Tm
+/F1 8.8 Tf
+11.5 TL
+(Recommendation\072 keep counselling facts in a reviewed\054 source\055linked table\073 let software find and explain them\054 but never invent) Tj
+T*
+(an official fee\054 bond or seat figure\056 Test privately with synthetic data first\056 Consider a live pilot only after the quality and capacity) Tj
+T*
+(checks below pass\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49.2378 526.8898 cm
+q
+0.070588 0.203922 0.301961 rg
+n
+0 153.6 496.8 -15.3 re
+f*
+1 1 1 rg
+n
+0 138.3 496.8 -24.6 re
+f*
+0.917647 0.945098 0.964706 rg
+n
+0 113.7 496.8 -24.6 re
+f*
+1 1 1 rg
+n
+0 89.1 496.8 -15.3 re
+f*
+0.917647 0.945098 0.964706 rg
+n
+0 73.8 496.8 -33.9 re
+f*
+1 1 1 rg
+n
+0 39.9 496.8 -15.3 re
+f*
+0.917647 0.945098 0.964706 rg
+n
+0 24.6 496.8 -24.6 re
+f*
+1 1 1 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 4 141.3 cm
+q
+1 1 1 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 7.3 Tf
+9.3 TL
+(Decision) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 108.4 141.3 cm
+q
+1 1 1 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 7.3 Tf
+9.3 TL
+(Plain\055language recommendation) Tj
+T*
+ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 4 126 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(What to build) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 108.4 116.7 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 11.3 Tm
+/F1 7.3 Tf
+9.3 TL
+(One private platform for counsellor questions and resume matching\056 Keep personal information inside the controlled) Tj
+T*
+(environment\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 101.4 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(How to use AI) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 108.4 92.1 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 11.3 Tm
+/F1 7.3 Tf
+9.3 TL
+-0.011139 Tw
+(Model M \05014 billion parameters\054 4\055bit weights\051 drafts answers\073 Model S \0508 billion\054 4\055bit\051 routes requests\056 These are case) Tj
+T*
+0 Tw
+(model labels\054 not tested choices\056 The Part E demo uses no language model\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 76.8 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(When to launch) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 108.4 76.8 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(Aim for a staged pilot on 15 March 2027\054 only if the quality\054 load\054 privacy and fairness checks pass\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 61.5 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(What the pilot says) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 108.4 42.9 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 20.6 Tm
+/F1 7.3 Tf
+9.3 TL
+(In the case pilot\054 M answered correctly on 72\045 and L on 81\045 of 300 questions\054 using retrieval with known faults\056 Our) Tj
+T*
+(small prototype found the right source in its top five 87\0565\045 of the time\073 every cited source matched in this test\056 This is) Tj
+T*
+(not production evidence\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 27.6 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(Estimated three\055year cost) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 108.4 27.6 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(INR 43\0566 lakh \0501 GPU\051\073 INR 54\0566 lakh \0502 GPUs\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 12.3 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(Decision needed now) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 108.4 3 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 11.3 Tm
+/F1 7.3 Tf
+9.3 TL
+(Approve a source\055first scope and two counsellors to label test questions\056 Decide on a second GPU only after the) Tj
+T*
+(week\05511 load test\056 Do not send personal data to an outside AI service\056) Tj
+T*
+ET
+Q
+Q
+q
+1 J
+1 j
+0.796078 0.835294 0.862745 RG
+0.35 w
+n
+0 153.6 m
+496.8 153.6 l
+S
+n
+0 0 m
+496.8 0 l
+S
+n
+0 0 m
+0 153.6 l
+S
+n
+496.8 0 m
+496.8 153.6 l
+S
+n
+0 138.3 m
+496.8 138.3 l
+S
+n
+0 113.7 m
+496.8 113.7 l
+S
+n
+0 89.1 m
+496.8 89.1 l
+S
+n
+0 73.8 m
+496.8 73.8 l
+S
+n
+0 39.9 m
+496.8 39.9 l
+S
+n
+0 24.6 m
+496.8 24.6 l
+S
+n
+104.4 0 m
+104.4 153.6 l
+S
+Q
+Q
+Q
+q
+1 0 0 1 45.6 519.8898 cm
+Q
+q
+1 0 0 1 49.9578 479.9898 cm
+q
+0.070588 0.203922 0.301961 rg
+n
+0 39.9 495.36 -15.3 re
+f*
+1 1 1 rg
+n
+0 24.6 495.36 -24.6 re
+f*
+1 1 1 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 4 27.6 cm
+q
+1 1 1 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 7.3 Tf
+9.3 TL
+(87\0565\045) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 127.84 27.6 cm
+q
+1 1 1 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 7.3 Tf
+9.3 TL
+(100\045) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 251.68 27.6 cm
+q
+1 1 1 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 7.3 Tf
+9.3 TL
+(21\05687) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 375.52 27.6 cm
+q
+1 1 1 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 7.3 Tf
+9.3 TL
+(15 Mar 2027) Tj
+T*
+ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 4 3 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 11.3 Tm
+/F1 7.3 Tf
+9.3 TL
+(Test questions with correct source) Tj
+T*
+(in top 5) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 127.84 3 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 11.3 Tm
+/F1 7.3 Tf
+9.3 TL
+(Numeric claims supported after) Tj
+T*
+(guard) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 251.68 12.3 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(Requests per second on result day) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 375.52 12.3 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(Target for staged pilot) Tj
+T*
+ET
+Q
+Q
+q
+1 J
+1 j
+0.796078 0.835294 0.862745 RG
+0.35 w
+n
+0 39.9 m
+495.36 39.9 l
+S
+n
+0 0 m
+495.36 0 l
+S
+n
+0 0 m
+0 39.9 l
+S
+n
+495.36 0 m
+495.36 39.9 l
+S
+n
+0 24.6 m
+495.36 24.6 l
+S
+n
+123.84 0 m
+123.84 39.9 l
+S
+n
+247.68 0 m
+247.68 39.9 l
+S
+n
+371.52 0 m
+371.52 39.9 l
+S
+Q
+Q
+Q
+q
+1 0 0 1 45.6 471.9898 cm
+Q
+q
+1 0 0 1 45.6 454.9898 cm
+q
+0.031373 0.494118 0.545098 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 10 Tf
+12 TL
+(HOW THE PRODUCT STAYS GROUNDED) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49.2378 412.0898 cm
+q
+0.070588 0.203922 0.301961 rg
+n
+0 39.9 496.8 -15.3 re
+f*
+1 1 1 rg
+n
+0 24.6 496.8 -24.6 re
+f*
+1 1 1 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 4 27.6 cm
+q
+1 1 1 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 7.3 Tf
+9.3 TL
+(1 Retrieve) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 169.6 27.6 cm
+q
+1 1 1 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 7.3 Tf
+9.3 TL
+(2 Verify) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 335.2 27.6 cm
+q
+1 1 1 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 7.3 Tf
+9.3 TL
+(3 Respond) Tj
+T*
+ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 4 3 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 11.3 Tm
+/F1 7.3 Tf
+9.3 TL
+(Filter by college\054 state\054 quota and session\056 Rank) Tj
+T*
+(only eligible source rows\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 169.6 3 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 11.3 Tm
+/F1 7.3 Tf
+9.3 TL
+(Check citations and every numeric claim against) Tj
+T*
+(the retrieved source\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 335.2 3 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 11.3 Tm
+/F1 7.3 Tf
+9.3 TL
+(Answer with source and session\054 or refuse and) Tj
+T*
+(route to a counsellor\056) Tj
+T*
+ET
+Q
+Q
+q
+1 J
+1 j
+0.796078 0.835294 0.862745 RG
+0.35 w
+n
+0 39.9 m
+496.8 39.9 l
+S
+n
+0 0 m
+496.8 0 l
+S
+n
+0 0 m
+0 39.9 l
+S
+n
+496.8 0 m
+496.8 39.9 l
+S
+n
+0 24.6 m
+496.8 24.6 l
+S
+n
+165.6 0 m
+165.6 39.9 l
+S
+n
+331.2 0 m
+331.2 39.9 l
+S
+Q
+Q
+Q
+q
+1 0 0 1 45.6 404.0898 cm
+Q
+q
+1 0 0 1 45.6 356.0898 cm
+q
+0.031373 0.494118 0.545098 RG
+0.8 w
+0.917647 0.945098 0.964706 rg
+n
+-6 -6 516.0756 56 re
+B*
+Q
+q
+0.070588 0.203922 0.301961 rg
+BT
+1 0 0 1 0 35 Tm
+/F2 9 Tf
+11 TL
+(The pilot reports 9\0563\045 unsupported\055number answers and 14\057300 wrong fee or bond figures\056 A wrong number can) Tj
+T*
+(cause direct family harm\056 A source\055linked fact store\054 hard session\057entity filters and a safe refusal are release) Tj
+T*
+(requirements\056 The prototype misses its proposed gate\073 it does not establish production quality\054 GPU latency or hiring) Tj
+T*
+(validity\056) Tj
+T*
+ET
+Q
+Q
+
+endstream
 endobj
 5 0 obj
 <<
-/Contents 14 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 12 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/F1 6 0 R
+/F2 7 0 R
 >>
 endobj
 6 0 obj
 <<
-/Contents 15 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 12 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 7 0 obj
 <<
-/Contents 16 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 12 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 8 0 obj
 <<
-/Contents 17 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 12 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/Contents 9 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
 >>
 endobj
 9 0 obj
 <<
-/Contents 18 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 12 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2892
 >>
+stream
+GauHNgMYe+&q0LUeB7jK6(8I/TqooM_RW@'6(H%B4kSR\[T))2=;!\@jc4n>r1YU=>B\eg9PYFKCe7($Nf'a53i"c\huS&:ZPqc@*1m,OJbq-.!Y8E>oCqa#IduNO-"6./.Bk'm_LM_]4e;ujTAEg0&>Vub&@+hl%8dfo&P'`k$9hhh_o=NJZ5o/5@H=6kY`M@!&\u738c0.lME5jP3.r=\I.2R\4g3i8jdV='5/HnRG_L?DWASG3Ud=b[R;.]2D.YMX>ZqGN;kYpRXJAAD^_cK+h1>%jiZBlS$g'YeN01:lj=CQ<0llHp1DmV#j5S8$(0\WZ`(A%e,Y]D^.84(777dR)pO^ohJH]>H*kmgC!=f%p=!+qkTh[$`QQNCqc/AhRK=AVq$Z>rkq%d:CIt7@LfC8T#TBECri9g2m=79Mro)YHO&IIt-;8@fD!#DFTk6\AkMu$pOrYCXZ&GZg`%G"//cbO;+>a?8K-APdd=@#ud1;b>-r.q12,i"Ht'GqXCn7,l*pD>(iG;)!%/9*X/Mag5;N@ep[nN!8d$BUZ-muXFG%^hG-<"1[?\H.W]>%su)U$d51"WD0X(T7A2Y"I3J;*$Y?.EVu`Jk!(INBns%XKXub]OA].?Hro].i/q<5o;$"#&;iH6SOE\n&hY7C`]6(YUhBIV+",=UV87J'l`Uh:eS"r6C>QX(Q_4Z]AQ^^k1"uV0$mhs)_>'E2%8>E^opnkk%I$5!d3,AJ1798qU0n1n*GjpGsRsNn0=6h6J_o/80^Uq)D`J<Jq0\j&XGXgE1ii;NSr#&g@0n%I2eLC=G/E5ZqpKsKWunZ?=Ce#-[Iom3UiF2nW@,#"!\<ahMCc@\_GOLidaI'GfH:tSE68XP<#M`-)C1r4^>^sFfEP"g#UnEm.k>Ag9OlKSYJ#R!YV+OLV3M2>kco<X/"_9?8"G2fNBl\HWhm.WnFN[QfB(<leIQc*RAq9iH!#E-Z`lQJ0:Os8qbDQ(hBAtdf<_K/&?+H9j+rjPmsbE4;j.!BZQ*%50'`4':,6&C(<o!,Acg]^r=iu[#iD2^r&R0_P&X\)%T):gflU*(cR.5O/8@IcQi@VjOK&1#<[,sRO3jf^SqbI9M@^0jA]/RiK"4kk/I<kXI-ksa205fcAF&US]6O94@T5M<q(bGk;rD4&$6UGGRXLp-5,bm?;0==1EOQVGqk"'T>eib0o;YmCW.!P3.7V_H[8(69>]0AE4.Q`7<*:`)Y&;#_V&84-QN&-_;VR*(8o$-'4=BCq.U+nL(5G+m4='$Z`EEX^.NQ-UtNlLD'+*8T(RNC7mhnV7rWc^Ydg1=ibJJ/ibesYX7QXT],<0&JfcQ3VR*)*_@coo0`o.#_*Vf!Y!sa&*]eFF,?']nhUGhJ9n,8OEhbT2CT+#7(_HI*,'Vnem%);T+@p"r)SqYF60":INA[lCcO+B!?jgZlmdt$BbNaQ.88:lY3,b?;>cLiBU,D[AW)al&M%.Ng#75kO'<G'fD@9KJ<GEbJ$lT!"ODo%e$b<nT>Ejm7Z-QPcmp%k-DD5!`5(cRD$]kbH'!ReeGu-Ebeoj[(312:/glF]YAhthLpJ/=Mg'u#/hKRB2<:.98N)]6Y/:OugOUN.>DEqpgkgH26n3Yj1T\$?n)H%pOk2W(1a<n)%%,R\DeK^c*eI"lCs0=00AN'f:c:a.bKr*!E<(buTCXAHX)1ojc\fIXXb!tXMrQ72/R3:T3V?mW*<Sk"$+p\h_=+86/;sLkkd+%&sD;6T*7suG;g8X7`/WOW0-oiKQp8Fum=B!;mW(WEEs6`#!&O.ff5E1ij&b5REIfsV2rn[<p2bjHIi?R4Wq!Z8mqJgBnEu)^9H1AOeoY7(f1N!j9F-(Pafl\U1#'77S[77=g'HK;)mJK97>#pDm1l_!\U*IUE6r2(ea?)q\8\@I-&Z/5814Dd^:/N3b7VN?K6+P[@_GA$2s2aP&;Xm75+l\.'5Dbkt+,V9GQq!=:l2OZ!I+hUR8+Q]HJ5JIO/Gmb9dT'5$F8oJeXti))qI_;o`oHYYM^sX!=.HeD#EgAFh[,TGUX&d*ha*DNib:]ALo9?*,0"(;)'k!L(cgN+jFS$imV6;'ismI8*BamA3eDK@`*I4S:C<4\UuRX/kiD7&J.O0VIAkslgQg/t?!=1'hOstP<:+l,SXeod['$PjQ.k;6dhi;$eE]okA@'fD3=l9tV(`"H@%hC&eblT@DRIL(;W3'nKtBY*Y+5e(G,%OQQEmO+'M;R6o3Rs.^(_[Ec(IoL,SX/>)q#?,CpKe$LC3],UceXMO<2hnf3la570efXA[^*gL9>-7:S;p:YmRSF7@,T3d:Qd;9;Um7nk4lm;XeJ>i%r&*\d9jgl"*muYI1*=Ea$^;86GM_^87d_ZDpHlh0%-qB$jUkgeGAFHA.[$Y=eO[Dk(Y!@dUS&J]%YkbGq<.f1]4J>P4_*=*PA?/I^'C%Q,F/AZI<8-:;W]flRJDXg,)IbnfFMXuk<Lgh0nn::AFfAB.6Q;3"ZtkacZ525ukt&^;*ZBraff[Y?!=OX2$l3L8"&]s#)@1p][Z'(q>Ild=[1a1<1cBf5%bdq)b7BT<WW&CG%,UI;0qellWuLkF$):;M"?J/N%Rg^Y5=^J^0);fii"!b!7YgIeT`.P!$*)<V^kX*tRFl!ERp``(TcE!C!eUZu]\5>pi^C=F8=B7s"4jD*-I<24;Qe"'^lG".h3MgH#]_[*D`(sGS>CWt;..C\eUheb!5X:l@b\O,mAP=G+q1I$JX462F4NoV.ebq``Y%Fa]AK[_%uV.i<U)H*h'W@q59)b6]Zs*E$4mET+e>0,63+7mo8JT?(GAMKte_GV;1R__]g'qc;D5LLYI,_l5([lQ%85tW"=S>Hj8ZZ/fLMgJV;YZa5&)-m(Ug#'Dl~>
+endstream
 endobj
 10 0 obj
 <<
-/PageMode /UseNone /Pages 12 0 R /Type /Catalog
+/Contents 11 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
 >>
 endobj
 11 0 obj
 <<
-/Author (\(anonymous\)) /CreationDate (D:20261126191035+05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261126191035+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (CGPRR Private AI Platform - Design Note) /Trapped /False
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 3261
 >>
+stream
+Gatm=>BAQ-&q9SYfU'mn*=:\1AGpNg2bDJiUoj#?k9Vbm\.hem!!@aL1t*OrAjK=X)`pej4IJc/JlmEQlaN?#,)@?OIu=fpjXn,i*CH@4D$+dt1:[9A]Xg9'GfImB($-17E`H^c%'5?GWefX1c'a<n@KiPFb7!MVcZ<-go(dukS$P]QMPQOCTe+IZW%*@0EF+k5YUhHN,QkZP%3qegZA>=`,ROEtgVN^9S):EQiUSSuKNhEQ7gjo1KYKbhmCXHm`u8^\3=K)bF5T0Y=+<M6^jEDA,YEs_iV$'WrIJ@HS<[_A9@L7-3A-"%E;K5LB-5G0cuN1&Wm"RG<[EQ^e.f$Z]I\U[;-G7PY]NjnrB!H0P409k'8VR>lAB\(rqkgM/R6,!nG;PLTAI;3"./J+JubMN?2[A+2o#=SqWcVU4YWMG.>iIkdPtO/^p5GJit>HXWr2=)Ooq4&^e"TtS(?rA[g9L/2/7[Y@'LRh_QH<:dXuYg8`uo+4FntS=ER"H-[A_nMi4l3<ksmEn73hLNK@Tt=W&p4/.\[c)[j/E]*HeA;FmrU)_V@ITKr],SR6n7m__gS(4'b$O2;EF!KM(1Uj(b@?tiE_2n0u[_8YUe$P5cVUphENj#M'aK1"gtd1!1:hP0]7FjHW:>%8Sk37pg[_J`N-nDW0_-P$uHfkBWHd3$)0^j>Ls&c`D)>%][J(<,*OSORK$Mm14@=IcbQ%r3IsM`$-V?:b[!Y8'*#n%kG5lrpCXJAkuYge5<e7MA6#SV@o*/bR+<\3Y"$$V%1F!+p!O*VZ;!G?Fc&TVGULBOK90B8X3l%2peLGP(2(6H>oLJYRZ7K3o4;Yh1HYYWa&^(^k_iV'!*SYqoT0;&qLEFMNTsUaYVRBH;`[QF((?MqU8Nn2%P#XuWSCY/?8%KJh3JSc"06BFbS+A]nrcPWeH4'hctT#t:)_nn[5f6NgE7BP5.R=N3?o_'1^#SAdaCVJfKM.j+P@<Um*1<kt^a$W]^)MMc[\Og0;jQ"6t@89.n=lCU]Zd_6iLXoTo<+B3lDU7b34Un6%0%qLk=91_ZCs%knI*3c>cGgm:E*jal+53(0@MKGq.N>`c#+$Cs1dr.5.b)E;ga\I0]^jSa=7,grV=0,O'[4-&U3WAqeCJf=q4Xrml^?&C9mG/E_I?(XP3j'1<Y.&#$*GQ\5=I?6I3Y[/PPC#X^c[k18G>mq&$u@>sl<</297p-Vk[k]C$*1cU73'd]Nu4Zs99!nGqjk!7aHDGHc+l9Jm()k(%k,_/#_=?sofU$U&W<ZhK%h<9^I3YSU?,Q$Qj+J.W@EGUpVmBXhK&"JoOs(5bm:)KSaQ08:%O#aheLVa<;:cT";Mff\UY1#URGlDogV"G00B)`8Wsl>^(nRDm]?&S(."mSdce4iJ!Ki$"2m:8LDEl#Xu4dkeSI6meH+6"2L,cXQZZ"4@XO(LSB(U1]"rZl`=D8NB<Df9BTLqt_)u_SdVm+rhj/WY,9&>npjJ2k('^qk*X7Bqjh^R,6N4A1-t7uMcfJc74!6D*dmHLXV(i3\S<kalIn,(Q7tUEA(46V!="UmdGdMNMRbSa+2%Z$n+fd+<\:VM"4&_oc3+1?mN9r3`7!(*>Np@2Us5bed5L7u^.\]oLXA&5]b(()b/>l7*V)dn&`2T5>89gdkO]J3olfd3;C!ZQhrnp'KJT/jaiF-%!UhX3B&+`Dd;Y*M*Qra>XRTIAD\.WEg>QeL5FTN_GWbH2FF]eM#U#%1n<i:WB8P9j39-3>WQ4]%M.So&c[;V2E<,qj]pmhFo#4559@iZu37Kn&O*?>a9(+o=4,/Oi[c7M:rTnZAjN3/r=G(9F;!S=4/HKg*J]n`5ZT"K<)HGc"Q9O5g#?59/['LtSKJhsEug:"9a*,u,,Y0BB5)8%f?]a'#QR9I.8QWC[ZcpP93lRnirNc-HQB&\?%Fi1.0N^]AqQ,4%OqYTq[3nU1'^4mQ.hlZ.&6`T-u(@?@<qf-G7jJMTkYk,S!DI!NoP'mu<5j]q>kFmc"gu$^>"WTfXoC"pcftl\u]f6U+#(^7CSITrj[0LUk8k9a3*u]8i*Mj_OhH5j3WQ:0j%PS)MlCNrZ!dmrqp&EMa"r=64(M#"jlK-M4*YP0AA6`J,Q2>aXUD9`@<!\Jjc6!G**"=MX,V01U_WW5p3%#_(6VnO!RQmq:%iN#!`t,uYIWCCT1?-SR`qr*;8$SEBaYUqCPXKe_"HT"O'V6#<M9ECN_.^nb,O`Nq$)]h^;1V0PQ24Pl4745#jXOW!K[<me<-Ul>`;7EC7c1)(8"BnB[-._Ua8Ys4PTDS=K6Pr!O.AJ&Im0C:)VeGH20(d6_a41_=-L*k,nVml$>kZ''LhNMSDk\oO'M#/fO6aj%i3k0h_TLAFD.M$L.gD^K@2UC)Zc/PM6`[I-T2(!#l8d"Dho-$cet8iROd;_%$lhM,c?No"ftQqF0L,=$k]O\fPlm.Qp?EM2MA&LBa9(50gu2peg((LCYtkQ,0VDNPQ5D3A5,4CTH2g.22'^?pe?s[\>&l"OTa-LAP,?\^D]Jf;$%;6M*Z,W"/aX/O(q620r]jqRZZHrP>Fu@lo.\2*.pmt##AmVP)LF7Stf0@RPM.trBT%Y8uQW0HX[eESc\nJJ4oM#*sGo;IPKdOZq@X^k#WEO_;_*JQ,,hQEKode`:;eKcD+t7c[+WKJK3KI(u<PXe&,c?s,l__O]h:NTnr).62D@]_Y4IP'$4Qp/@fW@D0J58S3Y?$1h#CP!:JXhO_#Hf8[X>Fn*)B?oTDnHlO\Pahd8a607j9FEu._YB*R`NBD$Fe@Dp2pB8tbA"0cce84J_F%/,cK8P)@8-`_cRKTEFPj]b\;W1<uuS9Llk*0>muN>o&B#4)d8hH^,1ia#?.p8?c#hFtK\3fQZaK?NeRoI:'an&T!pFE2M24*(R-bdBU,\(G+PG4'lT6bO"AWqW]'h(krK6ZYaX=_U%K)[m-F?u&`$G)dssq-#94pHZj%$ZUJQ"q"GlI1Kc58Nlj*KQMSPj>S=cGtjbt,u<W$E".EJ!5.KA@Mt(Xoa(50j<nIUd2J`:FKquM>QurM6NQ4PBE?2-a4,@o.8<M[33o0sVQMacE)[c?%[-08a)B$=a"kDs<#J0uP_;/#8CK&/FsTTHT6[;`"S.<46RWbGK:XE955<]2dO9rA-b,W93VVnB1`[ZCHYoSbs4p"aJ-(ff)Pp$K`SG?^;'1@Z%7*VU6Y?m*6A/4643a3`]pLK%hJja7)]5sB%?=kTmdGE+cMe''Uq%'~>
+endstream
 endobj
 12 0 obj
 <<
-/Count 6 /Kids [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R ] /Type /Pages
+/Contents 13 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
 >>
 endobj
 13 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2961
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2847
 >>
 stream
-GauHM>BAQ-&q9SYfU'm^*>p#FkK/p'];\Si30fd&F=&Xp\WTdQJ-(8Ld7f#eR0?#_Ebrq,4_KpL8E%#4bI?@]3!9cmp]$Ng^s>r(o*YdE_K5uEAhd!:_tirglOh>#/4^+UH'ZJ_#?Cu?83'B#*@ZdOQ9l:l,_ZGc,[kDQoKUiEFgTs_UL!J";\m>D:uoE$StpW=/5GauN5<_P5pmA%3+,Sh@7^Dn)]5-[q_X_VaT\3n$>[=C"/W4-hk8KA3n'B)/#\+7d&J"d"mZ<ioF8YO53`l96(%WWe%]>f'8`u8<YBHh78^X;*/?JW48\cIY=F4Y#tlEl3/dAPLU&'\"VHg$#Zt?MSEI\NmMko8.0.-YRpSM?JQHtb3n\u:)u0%&j9"21r-S\*i9^C6ip,Oo,CI.oT'm!V]dRU)-V>."Gn)A6U*:"s7@hEcMA#TVKFs%RVBedNU+?e4"9Ork0`#>@8iS*(05KNYg,(M4#"m]$MfgW%*/(>"+cTIm?HV=,>ojP<%U!d%1_5e[!63JM%5VDNpR5Sp-SU=Gj^*5&-!l!9(K3<2H6L+BXM`'OShUh,$aUC^%);''L0UKt#&LHih"?L#U^WGm.:6WIoDb>QI\'mDE=Q'B5C>GYr:Tj4BqFZpors%2LG^p);E#&b8iWg#^Yf<9\S&jK.%LO@5_-\9`&1S*Ydu\<*nO<G?j0;1fD$+rFC=dcXbB'.8QC$@_#H$&+VhKj2Ij77*@P0d!NB+u>lUKBTg6q9ZBV)<)<)L9[AlJ2YUCL8jLd@k@#EOOZ?*^*")I-:?oQ4[d)iR$nX25b0f[_+apJR`W9"@p.;S<9X*OkWk0T2Pn?j"=F;llG.@-]mDDOg_0!N!nE/h83_bsU[*k"\W_C3SN#ud-S-/91d9-TZg>bip+A"Kn188UR3EM,PpUaTkQ5:MOo\t-bHSu$E2XOn_/OiCOc%a0+8Z?qo)m@>&PhfJdJXg<iFrMh8T`I0g<"Y9TJc<eddAF<CD:?;1<1fsc<Tlm:2h,X3&?cG48(%gC1(nG(aXjlW%$hJnSe?eoL6m6MS$T2kA*5UtFh46oIYCLfQqm%o(EjYS7IRf,W(W(aPE8A[J3qT+.A_BumjJ8%;cb*60L[4nQ66#^RU*V[!+,0u:gE8>iPmaSR%"9Ed>,&9*M&N1a/\Ke&q?ZhH>\`AZY%o"@CkQOLNE-K<pIO3D%lfJSWnLhQRP`c&b(g4$>D.sM>dMHO$TR<H!Riob53N>hp]+Yj4GIWSf;,"70VUjg`f;3+^6T8[.-CtN^\eA&&Mloa[qdho/T_q:_3\$UYMUu/nfo"-3j`;A>KS^g0$kdRb#:4c^GkYV1k)?+>[qWkTX4fVQH3+;d'CT-21-%V_)YKIGcb+F)M[JF><HN(N$.-!d=@*j<f:"DMZYkaN<;sekP9_^k8^NG,6:TuK.uD=84PT+Eg3*]-E&ZK>#aN7PfbUcc%Ip2aQtf\*QV'=;T=2$#[-fQe;B5KTK/`e:HgXDklV/tGlH'P2h1N<5&@p!>Y?#gV5lPNbq/e/lfUFEjST801PgY@(1tS5=s>j/SWUDpF[mZoP[5l-M7+`I^MM/F,dn;-%83IeG+0ep9Xh%mned7^/K#ai,b5+:QS9Z(O_668Vpe<e)gi#]Ho=enMMLRK%s1q$C:B;U7gm:lZlfV8N[TpR7TXHkOUkO!6<3#Tp'rnPifnG#SSW\Qj;%siG_:U@gU[JfIuUcf5#*4HL/a)#Ko[4U&@=K))Jg[-`k,$=hZ?NqidR?*U]?=L<`O'OdQ^Id5rV@`eVY8?Vl-cH/_G6WX<go.Ar3b<qp5;8Sn!:;XKVc&f*BeB]g;oe=Y>\?+Xs8Jm%,;O/bKa)S@Gu`ai<DV*I<'.]T!g6,_&5u(_fXZ\3m5#O'O!e*-:P!C[9J_g?/QrWk(pgT!LKf`;a')'DffS=>VOR^OQ:\Lr8+?/1]-kbCSbP&f*2U;GEZXo79=:XEPM)ZfRG-)`8^N//WgHp3u=/FhdT*mbacakJN[:)oauB+3+4_5N[fH5NH2J&PoS,&c^:?GY6eQpm6HJ;rrJH^N:\_TPb4\hEB];rqh+4A\sA!G.CQ+'M4TXS/$DDm\@27[K&j#PWi@,D#&N=l$7s^(23[b+8=FcE:ei%bFcO0%t]T2%MR.9r7QFPSE8FVRn$VuP48:!HQqH`aAZi:f755Ud,.k(*l#2KHja$YU/6To91TP\m5;iYfJ[DR$"Y]!@ss6]L@UuB\j<-;.nk*,e?=ur-<on4\ClM<<k_\9*E6Kha<b.[LoE(LF?UH.;V7=EoRL]u#53R!\Gc@Y7dnP?B&(/CJ<#(l(EUJM]Z&o@pUIO^N&*40%;m83#,@-@8ni8A3"4Z%XDu5bjSXH\M-mBEq!7%60`CYa5#!ZU5+bU/C3oI&'tg#@If=S8IWhrB(%[Ljrt+-2D-jogU%<(GK1X,OnR8dql&+KR3"1;0Og@R;/kXdfOZ7q!g8.j#rsOU3OYnl'lOB*.7[`;H]-J93f2aulRA*,Cr0>)dW1*ei4o`E'cK02.I8seLqN56o;uLKfI7gn#'ia2$K@CW=C)=]Pb_9$*A]r.2Dd*b:9/1V*QES0FIEB(f>Bd+$dHm7sh$.NA7hW;>+8H,"-cnGDrIs&%@6XK@1YtLTI:E+27[atLH,TAO]9jLV[Y7]\F9#0jGX/:t#,<I"K<b:cQ'@EKqXL0LECt]oT!EmL0,'CS5QBfjI.CiPd`6U[?+b9iFD.Bc,\gc07=Kbf%92@i[JhLfgS=@h_W*T)b#fTW(Ggm.0E.Q=]-"9d::>f0`MFE_bG.ss?WGNqX-mX3]n(kk%5$;Kc_2j2YYH,Wdu;+-hk5"3>r)"Zd>9-aMAZTHXL4er9gOChmdpZQe2WZsW=um\s5!BH)JQ18VoHj,kbY^i_-AsI$dq>;I:pn->.S1+G-Td))1#dlL"=,7.Q=/br>Wf)9%:/0DK@aCi95YT=0oL~>endstream
+Gatm<>AkHB%Xua-i6)/V"'_2jV1)%#[%#kugQSFGEIb^C)VWd,N&6eVG.d%"?VodN3,R-OgS-sud=qKdOjlmU&3p5hs!o"<=1</H3eT2=gEhLZ9AoLqSDPB94CUaB#AFLGaGV;RJX&N'Ag(Eo3DpET/;#ojBa,$BC!*_D*<p8g3SKD98STseAT<k;AH==ge#^W@-#$4E$()HEkWsoa">#QUMWjMG"-_1mn#ikQj9!VGK=,UEJD_4%'*t_A1S&Je6,ak":=X#0=N>.>'1<^Ckm^$HPeDV%^Z"m1JoRG69gTW9EH\!-JR^ZErQ!=+UCg\P1<>B,,t1seBZNk5*i)4*/.1AlML`[ZR3%tLJ=)!3^Q'G\]W"Q0alM:"odu]M-b)@TH%1)LQRB8?s1#Rb1POF.(Y;aO2`G\rFU%<;0E+'orTb&q06(RV,@#4*k:s3:9Z""6QM.ce**4uV$9YK4j1=C<")%iBCYWmj!&q2M-#a>$2e\jQ`G>9V":g#&6j"sr5(bL\=o!S$N7+L)(1ouNjhRTDOejVt_1b^i_P7KAlLCG&42ZaSgS0eBG.T2Nm!(+K;K+"kRY(J\le2DA(#XLu7M:#L)Vop0gGRX0rN-l4TbU&*[*LKeeP43rJm78[l7%-1Y\UqK?c+lO"ud1(BOJH<@Qipk\.`YZ(n@NF?nGH#+`$=cJG6]jCBUWPXekF@=B_r7l"Y7l3ClXB8itr<XtEMdF>Yg5dsfLJD91ci)QOTp<iX[U`iW)V:qXUnXADo1VBBtdisMJ;BUrBOBEM!f#^jg>]f!7PHslFs`"k>6]8"e:pW&_ShOlU/686JP,FOL7Q#pD1BN)16YInCCS/785h\e!Q!m!0`6;hEsJ6A8F(_":PpS/;`hgS98ZKNfS=;g7(Oom6/3Mt#`4NN7_8]o3=,f]r/IU'0cq$kG5L-5eqT3k)U6'eaR2p^H[YCpT7@M2SeIrAb9,?KcS:Yn>R7BH:!L&ZL.d;1599&"A2h<mj';,[=FU.aRU1C2%:"bklIC1qrZ_@A/`'Wh6#1c"-Rch.3,2lOOVFqt:dZ-[7aS1T5Eg*lu\ZmF[LF"iiZ+CJ@GN,=&uiZ"uH)gGu)_d<'WUtYUf5XPp\obIU0"A_NF`%fGa(<WasB1$::CJ)%mBE)>44"\,D_fE,6b_#I)qu<Z`J"X8AH["pgC(:Fe]fAX1XjQl=LKXaf_;_)@o$1pHh6'2N46>&WUk"`X>mi%#YF`:W?_K[k=O9Q(`q"aA8>>[CMte%@?ZTrXQdig6bM%9/VjhA-Tm*sIWJFY9Yl;="?6XT8B=M3@E;!M`n[%.+\O3-fgW`d3V<Hu0Eoil#N1WiTSlero4&.=q\9\A\$_@`aT2kbp8I#a-K9f`"G"sS$Wm3\Z!k]=l=(1b:)#l]*iU8"WQW]Cd^kt+2aoiO^85cHb=Id8%JQ+K'-ea&HKgIT33#k%!g[FB^L':qLi5s%oj$/89:H4(Hs"V`BRPE%]O($&WLLJ2PoJ9oXlll#9%Nn/2ZCgE3NDk=SNIn'>F@aEC]sft6d8LbW[Cf$,'(.+*h$^0?DF_!(SCpKC4!'R=Hr"!+B]N'#[3s,G#Q!<KoKCr@E&WXA?L3O2@Rh^BMmXe-T,nVQ"bP?HiEnQ]J618G8djB2P+V1lNC<*3['Yk0Q*4s3IdG,tHNFXOJ&]%^^t"Gp#\Ts:4-s1jKm$,sP9.+b7hoKE60M'HXS38CS/V#M:t49.7HHiXnl(Wm9sP$c<E1Q[O_P%WndPXJ8]jWTl-9?m1J+H)!JaBBe\d1Cn(X;35(j&?<&b0JO=CT@Wcnn%8!3KSp?oU?.Xn=(98]VT[L4Co><qfn>2IrH^>dZINC>fl4S;Jn;,8Yn[;q#7l>b??CG\&pj3.,7$+*0>\CgVj>du3lO/B2'NEDB?$*Ga\Oe5mK!>e403u!EJ^qRIWl]kRR1t!qZWh`hO.;Vg?D*Y*.n#%;<=OWjFYPOE&_8V24op)=-.)t%*ObsN4\IJ:B)4VWq!K$Sh./b&UN4V<Mh)d-4Ubl1J_<GQ?SQ8]T<d5,kB6NR4Lq5glJ7S/p&^m@c8;"t"lrp;gL::qIG[9bdo-6!**]eE"q7-R`P,0U:WM8cpSG,<C+gC0@?2502h,:;Y:2Pu.,h9?G3pIap$Uu8Qnrukt3PMF6oPUL0lct&`U\I*W?_N`8oo,LiC!MSXn5ENi`.R[t=1n8*UX&Q]YWD+p^%?2hp?q8fS<.YX5nnYZpn@#V-Mp;!PerkueiLO^$A<:88lZRL$nbDg^YfR5@FkpF,efb<hn>CD(_9fu0r<+r(;p6=dC3>I%!Otan!UhBGa;*[0?AMnT&!*J8tN'R!s-LbfB9IopJX8FqHU,XRef#Y:tDfV$YZnfCC>OSBW>:dqmHiCq\Us]NaUup\R.ZmTa4[0Dfst]LFHJKj&\Um4!iJL6b)5!kV*_4rWm_3MC&alDH?j_5b>_XDL>!-5i]@RhT)GXBKr[2cS8P8U.3_M+W.j>pE"a&]SUHS'E/mnSjGIGZRJ;)f1-YU(m.&ZBW\i&#K_FB!8A#g#\Ui<0V:em(PlDn=AmjEC,Spr':!ohfshT,/PZ#!imT0A^2>9k.jM#f-d['YQF5RI%r"*Ihk$^ONl3QHBn0Bcgh3,^CJDV_Y,q9I5U'F-8LF\8dF<dEZ]G!PDjT9^W(e&_8p`Z#*`$1j&I7M[*;6KlT9recH2N2ZRSgIl'K0DPlcPlh_SRE3CKPXXeP`NHi7%:6TadhElA4gHHOm=5W0"hI[FV,W5(`.-#_>>R&S`EM]]u-9)r2At>in@QP/F9%OJ7*9O4;)2o`lJ*N#k?9]6BJ5f5Ie+<k^oAmTt:4Zf(%sD!?Np~>
+endstream
 endobj
 14 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2892
+/Contents 15 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
-stream
-GauHNgMYe+&q0LUeB7jK6(8I/TqooM_RW@'6(H%B4kSR\[T))2=;!\@jc4n>r1YU=>B\eg9PYFKCe7($Nf'a53i"c\huS&:ZPqc@*1m,OJbq-.!Y8E>oCqa#IduNO-"6./.Bk'm_LM_]4e;ujTAEg0&>Vub&@+hl%8dfo&P'`k$9hhh_o=NJZ5o/5@H=6kY`M@!&\u738c0.lME5jP3.r=\I.2R\4g3i8jdV='5/HnRG_L?DWASG3Ud=b[R;.]2D.YMX>ZqGN;kYpRXJAAD^_cK+h1>%jiZBlS$g'YeN01:lj=CQ<0llHp1DmV#j5S8$(0\WZ`(A%e,Y]D^.84(777dR)pO^ohJH]>H*kmgC!=f%p=!+qkTh[$`QQNCqc/AhRK=AVq$Z>rkq%d:CIt7@LfC8T#TBECri9g2m=79Mro)YHO&IIt-;8@fD!#DFTk6\AkMu$pOrYCXZ&GZg`%G"//cbO;+>a?8K-APdd=@#ud1;b>-r.q12,i"Ht'GqXCn7,l*pD>(iG;)!%/9*X/Mag5;N@ep[nN!8d$BUZ-muXFG%^hG-<"1[?\H.W]>%su)U$d51"WD0X(T7A2Y"I3J;*$Y?.EVu`Jk!(INBns%XKXub]OA].?Hro].i/q<5o;$"#&;iH6SOE\n&hY7C`]6(YUhBIV+",=UV87J'l`Uh:eS"r6C>QX(Q_4Z]AQ^^k1"uV0$mhs)_>'E2%8>E^opnkk%I$5!d3,AJ1798qU0n1n*GjpGsRsNn0=6h6J_o/80^Uq)D`J<Jq0\j&XGXgE1ii;NSr#&g@0n%I2eLC=G/E5ZqpKsKWunZ?=Ce#-[Iom3UiF2nW@,#"!\<ahMCc@\_GOLidaI'GfH:tSE68XP<#M`-)C1r4^>^sFfEP"g#UnEm.k>Ag9OlKSYJ#R!YV+OLV3M2>kco<X/"_9?8"G2fNBl\HWhm.WnFN[QfB(<leIQc*RAq9iH!#E-Z`lQJ0:Os8qbDQ(hBAtdf<_K/&?+H9j+rjPmsbE4;j.!BZQ*%50'`4':,6&C(<o!,Acg]^r=iu[#iD2^r&R0_P&X\)%T):gflU*(cR.5O/8@IcQi@VjOK&1#<[,sRO3jf^SqbI9M@^0jA]/RiK"4kk/I<kXI-ksa205fcAF&US]6O94@T5M<q(bGk;rD4&$6UGGRXLp-5,bm?;0==1EOQVGqk"'T>eib0o;YmCW.!P3.7V_H[8(69>]0AE4.Q`7<*:`)Y&;#_V&84-QN&-_;VR*(8o$-'4=BCq.U+nL(5G+m4='$Z`EEX^.NQ-UtNlLD'+*8T(RNC7mhnV7rWc^Ydg1=ibJJ/ibesYX7QXT],<0&JfcQ3VR*)*_@coo0`o.#_*Vf!Y!sa&*]eFF,?']nhUGhJ9n,8OEhbT2CT+#7(_HI*,'Vnem%);T+@p"r)SqYF60":INA[lCcO+B!?jgZlmdt$BbNaQ.88:lY3,b?;>cLiBU,D[AW)al&M%.Ng#75kO'<G'fD@9KJ<GEbJ$lT!"ODo%e$b<nT>Ejm7Z-QPcmp%k-DD5!`5(cRD$]kbH'!ReeGu-Ebeoj[(312:/glF]YAhthLpJ/=Mg'u#/hKRB2<:.98N)]6Y/:OugOUN.>DEqpgkgH26n3Yj1T\$?n)H%pOk2W(1a<n)%%,R\DeK^c*eI"lCs0=00AN'f:c:a.bKr*!E<(buTCXAHX)1ojc\fIXXb!tXMrQ72/R3:T3V?mW*<Sk"$+p\h_=+86/;sLkkd+%&sD;6T*7suG;g8X7`/WOW0-oiKQp8Fum=B!;mW(WEEs6`#!&O.ff5E1ij&b5REIfsV2rn[<p2bjHIi?R4Wq!Z8mqJgBnEu)^9H1AOeoY7(f1N!j9F-(Pafl\U1#'77S[77=g'HK;)mJK97>#pDm1l_!\U*IUE6r2(ea?)q\8\@I-&Z/5814Dd^:/N3b7VN?K6+P[@_GA$2s2aP&;Xm75+l\.'5Dbkt+,V9GQq!=:l2OZ!I+hUR8+Q]HJ5JIO/Gmb9dT'5$F8oJeXti))qI_;o`oHYYM^sX!=.HeD#EgAFh[,TGUX&d*ha*DNib:]ALo9?*,0"(;)'k!L(cgN+jFS$imV6;'ismI8*BamA3eDK@`*I4S:C<4\UuRX/kiD7&J.O0VIAkslgQg/t?!=1'hOstP<:+l,SXeod['$PjQ.k;6dhi;$eE]okA@'fD3=l9tV(`"H@%hC&eblT@DRIL(;W3'nKtBY*Y+5e(G,%OQQEmO+'M;R6o3Rs.^(_[Ec(IoL,SX/>)q#?,CpKe$LC3],UceXMO<2hnf3la570efXA[^*gL9>-7:S;p:YmRSF7@,T3d:Qd;9;Um7nk4lm;XeJ>i%r&*\d9jgl"*muYI1*=Ea$^;86GM_^87d_ZDpHlh0%-qB$jUkgeGAFHA.[$Y=eO[Dk(Y!@dUS&J]%YkbGq<.f1]4J>P4_*=*PA?/I^'C%Q,F/AZI<8-:;W]flRJDXg,)IbnfFMXuk<Lgh0nn::AFfAB.6Q;3"ZtkacZ525ukt&^;*ZBraff[Y?!=OX2$l3L8"&]s#)@1p][Z'(q>Ild=[1a1<1cBf5%bdq)b7BT<WW&CG%,UI;0qellWuLkF$):;M"?J/N%Rg^Y5=^J^0);fii"!b!7YgIeT`.P!$*)<V^kX*tRFl!ERp``(TcE!C!eUZu]\5>pi^C=F8=B7s"4jD*-I<24;Qe"'^lG".h3MgH#]_[*D`(sGS>CWt;..C\eUheb!5X:l@b\O,mAP=G+q1I$JX462F4NoV.ebq``Y%Fa]AK[_%uV.i<U)H*h'W@q59)b6]Zs*E$4mET+e>0,63+7mo8JT?(GAMKte_GV;1R__]g'qc;D5LLYI,_l5([lQ%85tW"=S>Hj8ZZ/fLMgJV;YZa5&)-m(Ug#'Dl~>endstream
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
 endobj
 15 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 3261
+/Length 7227
 >>
 stream
-Gatm=>BAQ-&q9SYfU'mn*=:\1AGpNg2bDJiUoj#?k9Vbm\.hem!!@aL1t*OrAjK=X)`pej4IJc/JlmEQlaN?#,)@?OIu=fpjXn,i*CH@4D$+dt1:[9A]Xg9'GfImB($-17E`H^c%'5?GWefX1c'a<n@KiPFb7!MVcZ<-go(dukS$P]QMPQOCTe+IZW%*@0EF+k5YUhHN,QkZP%3qegZA>=`,ROEtgVN^9S):EQiUSSuKNhEQ7gjo1KYKbhmCXHm`u8^\3=K)bF5T0Y=+<M6^jEDA,YEs_iV$'WrIJ@HS<[_A9@L7-3A-"%E;K5LB-5G0cuN1&Wm"RG<[EQ^e.f$Z]I\U[;-G7PY]NjnrB!H0P409k'8VR>lAB\(rqkgM/R6,!nG;PLTAI;3"./J+JubMN?2[A+2o#=SqWcVU4YWMG.>iIkdPtO/^p5GJit>HXWr2=)Ooq4&^e"TtS(?rA[g9L/2/7[Y@'LRh_QH<:dXuYg8`uo+4FntS=ER"H-[A_nMi4l3<ksmEn73hLNK@Tt=W&p4/.\[c)[j/E]*HeA;FmrU)_V@ITKr],SR6n7m__gS(4'b$O2;EF!KM(1Uj(b@?tiE_2n0u[_8YUe$P5cVUphENj#M'aK1"gtd1!1:hP0]7FjHW:>%8Sk37pg[_J`N-nDW0_-P$uHfkBWHd3$)0^j>Ls&c`D)>%][J(<,*OSORK$Mm14@=IcbQ%r3IsM`$-V?:b[!Y8'*#n%kG5lrpCXJAkuYge5<e7MA6#SV@o*/bR+<\3Y"$$V%1F!+p!O*VZ;!G?Fc&TVGULBOK90B8X3l%2peLGP(2(6H>oLJYRZ7K3o4;Yh1HYYWa&^(^k_iV'!*SYqoT0;&qLEFMNTsUaYVRBH;`[QF((?MqU8Nn2%P#XuWSCY/?8%KJh3JSc"06BFbS+A]nrcPWeH4'hctT#t:)_nn[5f6NgE7BP5.R=N3?o_'1^#SAdaCVJfKM.j+P@<Um*1<kt^a$W]^)MMc[\Og0;jQ"6t@89.n=lCU]Zd_6iLXoTo<+B3lDU7b34Un6%0%qLk=91_ZCs%knI*3c>cGgm:E*jal+53(0@MKGq.N>`c#+$Cs1dr.5.b)E;ga\I0]^jSa=7,grV=0,O'[4-&U3WAqeCJf=q4Xrml^?&C9mG/E_I?(XP3j'1<Y.&#$*GQ\5=I?6I3Y[/PPC#X^c[k18G>mq&$u@>sl<</297p-Vk[k]C$*1cU73'd]Nu4Zs99!nGqjk!7aHDGHc+l9Jm()k(%k,_/#_=?sofU$U&W<ZhK%h<9^I3YSU?,Q$Qj+J.W@EGUpVmBXhK&"JoOs(5bm:)KSaQ08:%O#aheLVa<;:cT";Mff\UY1#URGlDogV"G00B)`8Wsl>^(nRDm]?&S(."mSdce4iJ!Ki$"2m:8LDEl#Xu4dkeSI6meH+6"2L,cXQZZ"4@XO(LSB(U1]"rZl`=D8NB<Df9BTLqt_)u_SdVm+rhj/WY,9&>npjJ2k('^qk*X7Bqjh^R,6N4A1-t7uMcfJc74!6D*dmHLXV(i3\S<kalIn,(Q7tUEA(46V!="UmdGdMNMRbSa+2%Z$n+fd+<\:VM"4&_oc3+1?mN9r3`7!(*>Np@2Us5bed5L7u^.\]oLXA&5]b(()b/>l7*V)dn&`2T5>89gdkO]J3olfd3;C!ZQhrnp'KJT/jaiF-%!UhX3B&+`Dd;Y*M*Qra>XRTIAD\.WEg>QeL5FTN_GWbH2FF]eM#U#%1n<i:WB8P9j39-3>WQ4]%M.So&c[;V2E<,qj]pmhFo#4559@iZu37Kn&O*?>a9(+o=4,/Oi[c7M:rTnZAjN3/r=G(9F;!S=4/HKg*J]n`5ZT"K<)HGc"Q9O5g#?59/['LtSKJhsEug:"9a*,u,,Y0BB5)8%f?]a'#QR9I.8QWC[ZcpP93lRnirNc-HQB&\?%Fi1.0N^]AqQ,4%OqYTq[3nU1'^4mQ.hlZ.&6`T-u(@?@<qf-G7jJMTkYk,S!DI!NoP'mu<5j]q>kFmc"gu$^>"WTfXoC"pcftl\u]f6U+#(^7CSITrj[0LUk8k9a3*u]8i*Mj_OhH5j3WQ:0j%PS)MlCNrZ!dmrqp&EMa"r=64(M#"jlK-M4*YP0AA6`J,Q2>aXUD9`@<!\Jjc6!G**"=MX,V01U_WW5p3%#_(6VnO!RQmq:%iN#!`t,uYIWCCT1?-SR`qr*;8$SEBaYUqCPXKe_"HT"O'V6#<M9ECN_.^nb,O`Nq$)]h^;1V0PQ24Pl4745#jXOW!K[<me<-Ul>`;7EC7c1)(8"BnB[-._Ua8Ys4PTDS=K6Pr!O.AJ&Im0C:)VeGH20(d6_a41_=-L*k,nVml$>kZ''LhNMSDk\oO'M#/fO6aj%i3k0h_TLAFD.M$L.gD^K@2UC)Zc/PM6`[I-T2(!#l8d"Dho-$cet8iROd;_%$lhM,c?No"ftQqF0L,=$k]O\fPlm.Qp?EM2MA&LBa9(50gu2peg((LCYtkQ,0VDNPQ5D3A5,4CTH2g.22'^?pe?s[\>&l"OTa-LAP,?\^D]Jf;$%;6M*Z,W"/aX/O(q620r]jqRZZHrP>Fu@lo.\2*.pmt##AmVP)LF7Stf0@RPM.trBT%Y8uQW0HX[eESc\nJJ4oM#*sGo;IPKdOZq@X^k#WEO_;_*JQ,,hQEKode`:;eKcD+t7c[+WKJK3KI(u<PXe&,c?s,l__O]h:NTnr).62D@]_Y4IP'$4Qp/@fW@D0J58S3Y?$1h#CP!:JXhO_#Hf8[X>Fn*)B?oTDnHlO\Pahd8a607j9FEu._YB*R`NBD$Fe@Dp2pB8tbA"0cce84J_F%/,cK8P)@8-`_cRKTEFPj]b\;W1<uuS9Llk*0>muN>o&B#4)d8hH^,1ia#?.p8?c#hFtK\3fQZaK?NeRoI:'an&T!pFE2M24*(R-bdBU,\(G+PG4'lT6bO"AWqW]'h(krK6ZYaX=_U%K)[m-F?u&`$G)dssq-#94pHZj%$ZUJQ"q"GlI1Kc58Nlj*KQMSPj>S=cGtjbt,u<W$E".EJ!5.KA@Mt(Xoa(50j<nIUd2J`:FKquM>QurM6NQ4PBE?2-a4,@o.8<M[33o0sVQMacE)[c?%[-08a)B$=a"kDs<#J0uP_;/#8CK&/FsTTHT6[;`"S.<46RWbGK:XE955<]2dO9rA-b,W93VVnB1`[ZCHYoSbs4p"aJ-(ff)Pp$K`SG?^;'1@Z%7*VU6Y?m*6A/4643a3`]pLK%hJja7)]5sB%?=kTmdGE+cMe''Uq%'~>endstream
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+q
+0.847059 0.878431 0.901961 RG
+n
+39.6 34.56 m
+555.6756 34.56 l
+S
+BT
+/F1 7 Tf
+8.4 TL
+ET
+0.345098 0.415686 0.458824 rg
+BT
+1 0 0 1 40.32 22.32 Tm
+(CGPRR AI Developer case \174 constructed data unless stated \174 26 Nov 2026) Tj
+T*
+ET
+BT
+1 0 0 1 541.3336 22.32 Tm
+(5 \057 6) Tj
+T*
+ET
+Q
+q
+1 0 0 1 45.6 784.4898 cm
+q
+0.070588 0.203922 0.301961 rg
+BT
+1 0 0 1 0 3 Tm
+/F2 16 Tf
+19 TL
+(PART F \174 BUILD OR BUY) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 766.4898 cm
+q
+0.031373 0.494118 0.545098 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 10 Tf
+12 TL
+(Three\055year rupee view and spare capacity) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49.2378 616.4898 cm
+q
+0.070588 0.203922 0.301961 rg
+n
+0 147 496.8 -15.3 re
+f*
+1 1 1 rg
+n
+0 131.7 496.8 -15.3 re
+f*
+0.917647 0.945098 0.964706 rg
+n
+0 116.4 496.8 -15.3 re
+f*
+1 1 1 rg
+n
+0 101.1 496.8 -15.3 re
+f*
+0.917647 0.945098 0.964706 rg
+n
+0 85.8 496.8 -15.3 re
+f*
+1 1 1 rg
+n
+0 70.5 496.8 -15.3 re
+f*
+0.917647 0.945098 0.964706 rg
+n
+0 55.2 496.8 -15.3 re
+f*
+1 1 1 rg
+n
+0 39.9 496.8 -15.3 re
+f*
+0.917647 0.945098 0.964706 rg
+n
+0 24.6 496.8 -24.6 re
+f*
+1 1 1 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 4 134.7 cm
+q
+1 1 1 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 7.3 Tf
+9.3 TL
+(Three\055year option \057 measure) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 148 134.7 cm
+q
+1 1 1 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 7.3 Tf
+9.3 TL
+(Estimated cost) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 252.4 134.7 cm
+q
+1 1 1 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 7.3 Tf
+9.3 TL
+(What is included) Tj
+T*
+ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 4 119.4 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(Run on our own equipment\054 1 GPU) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 148 119.4 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(INR 43\0566 lakh) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 252.4 119.4 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(Workstation\054 power\054 cooling\054 replacement reserve and staff) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 104.1 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(Run on our own equipment\054 2 GPUs) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 148 104.1 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(INR 54\0566 lakh) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 252.4 104.1 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(Adds a second GPU\054 reserve and power) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 88.8 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(Cloud model service\054 before savings) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 148 88.8 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(INR 117\0563 lakh) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 252.4 88.8 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(Same estimated question and resume workload\073 illustrative price) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 73.5 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(Cloud service\054 with savings assumed) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 148 73.5 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(INR 43\0566 lakh) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 252.4 73.5 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(Assumes caching\054 direct lookup\054 shorter prompts and lower staff time) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 58.2 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(Cloud cost per 1\054000 chats) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 148 58.2 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(INR 1\054092) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 252.4 58.2 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(Model\055service charges only) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 42.9 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(Own equipment per 1\054000 chats) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 148 42.9 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(INR 424) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 252.4 42.9 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(All costs\073 90\045 assigned to chat service) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 27.6 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(Own equipment\054 hardware portion) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 148 27.6 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(INR 104 \057 1\054000 chats) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 252.4 27.6 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(Assumes hardware is already paid for) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 12.3 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(Monthly break\055even volume) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 148 3 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 11.3 Tm
+/F1 7.3 Tf
+9.3 TL
+(64\054800 raw \057 239\054200 with) Tj
+T*
+(savings) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 252.4 12.3 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(Estimated monthly volume where own equipment costs less) Tj
+T*
+ET
+Q
+Q
+q
+1 J
+1 j
+0.796078 0.835294 0.862745 RG
+0.35 w
+n
+0 147 m
+496.8 147 l
+S
+n
+0 0 m
+496.8 0 l
+S
+n
+0 0 m
+0 147 l
+S
+n
+496.8 0 m
+496.8 147 l
+S
+n
+0 131.7 m
+496.8 131.7 l
+S
+n
+0 116.4 m
+496.8 116.4 l
+S
+n
+0 101.1 m
+496.8 101.1 l
+S
+n
+0 85.8 m
+496.8 85.8 l
+S
+n
+0 70.5 m
+496.8 70.5 l
+S
+n
+0 55.2 m
+496.8 55.2 l
+S
+n
+0 39.9 m
+496.8 39.9 l
+S
+n
+0 24.6 m
+496.8 24.6 l
+S
+n
+144 0 m
+144 147 l
+S
+n
+248.4 0 m
+248.4 147 l
+S
+Q
+Q
+Q
+q
+1 0 0 1 45.6 552.9898 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 48.7 Tm
+/F1 8.8 Tf
+11.5 TL
+(Annual CTC in this estimate\072 INR 0\056 The internship is unpaid and began in June 2026\056) Tj
+T*
+(Other assumptions include a junior hire at INR 55\054000\057month for 33 months\054) Tj
+T*
+(Electricity is INR 9\05680\057kWh\054 cooling at 0\0569 kW\054 and a 15\045 hardware reserve\056) Tj
+T*
+-0.1124 Tw
+(The model covers 3\05609 million chats over three years\056 These are estimates\054 not vendor quotes\056) Tj
+T*
+0 Tw
+() Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 512.4898 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 25.7 Tm
+/F1 8.8 Tf
+11.5 TL
+(With modeled savings\054 both options cost about INR 43\0566 lakh over three years\073) Tj
+T*
+(compare based on data control and operating needs\054 not the small modeled difference\056 Do not send) Tj
+T*
+(personal data to a cloud service until counsel approves the exact data flow\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 448.9898 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 48.7 Tm
+/F1 8.8 Tf
+11.5 TL
+(Spare GPU rental\072 after resume work and daily handover\054 the model estimates about 1\054780 unused hours per year\056 At an) Tj
+T*
+(assumed INR 80\057hour and 40\045 paid occupancy\054 gross revenue is about INR 57\054000\057year\056 Recommendation\072 do not rent it\056) Tj
+T*
+(NVIDIA\222s supported\055hardware list does not show RTX 6000 Ada for its GPU partitioning feature\073 confirm the exact product and) Tj
+T*
+(driver before relying on isolation\056 Separate software processes do not isolate student or doctor data\056 Revisit only with dedicated) Tj
+T*
+(hardware\054 separate accounts and storage\054 contracts\054 verified data wiping\054 and security\057counsel approval\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 421.9898 cm
+q
+0.031373 0.494118 0.545098 RG
+0.8 w
+0.917647 0.945098 0.964706 rg
+n
+-6 -6 516.0756 34 re
+B*
+Q
+q
+0.070588 0.203922 0.301961 rg
+BT
+1 0 0 1 0 13 Tm
+/F2 9 Tf
+11 TL
+-0.07812 Tw
+(Result\055day raw API tokens\072 INR 65\054520 for the day\054 modeled at case prices\073 not an approved route or quote\056 Two GPUs) Tj
+T*
+0 Tw
+(do not cover result day at 70\045 utilization\056) Tj
+T*
+ET
+Q
+Q
+
+endstream
 endobj
 16 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2847
+/Contents 17 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
-stream
-Gatm<>AkHB%Xua-i6)/V"'_2jV1)%#[%#kugQSFGEIb^C)VWd,N&6eVG.d%"?VodN3,R-OgS-sud=qKdOjlmU&3p5hs!o"<=1</H3eT2=gEhLZ9AoLqSDPB94CUaB#AFLGaGV;RJX&N'Ag(Eo3DpET/;#ojBa,$BC!*_D*<p8g3SKD98STseAT<k;AH==ge#^W@-#$4E$()HEkWsoa">#QUMWjMG"-_1mn#ikQj9!VGK=,UEJD_4%'*t_A1S&Je6,ak":=X#0=N>.>'1<^Ckm^$HPeDV%^Z"m1JoRG69gTW9EH\!-JR^ZErQ!=+UCg\P1<>B,,t1seBZNk5*i)4*/.1AlML`[ZR3%tLJ=)!3^Q'G\]W"Q0alM:"odu]M-b)@TH%1)LQRB8?s1#Rb1POF.(Y;aO2`G\rFU%<;0E+'orTb&q06(RV,@#4*k:s3:9Z""6QM.ce**4uV$9YK4j1=C<")%iBCYWmj!&q2M-#a>$2e\jQ`G>9V":g#&6j"sr5(bL\=o!S$N7+L)(1ouNjhRTDOejVt_1b^i_P7KAlLCG&42ZaSgS0eBG.T2Nm!(+K;K+"kRY(J\le2DA(#XLu7M:#L)Vop0gGRX0rN-l4TbU&*[*LKeeP43rJm78[l7%-1Y\UqK?c+lO"ud1(BOJH<@Qipk\.`YZ(n@NF?nGH#+`$=cJG6]jCBUWPXekF@=B_r7l"Y7l3ClXB8itr<XtEMdF>Yg5dsfLJD91ci)QOTp<iX[U`iW)V:qXUnXADo1VBBtdisMJ;BUrBOBEM!f#^jg>]f!7PHslFs`"k>6]8"e:pW&_ShOlU/686JP,FOL7Q#pD1BN)16YInCCS/785h\e!Q!m!0`6;hEsJ6A8F(_":PpS/;`hgS98ZKNfS=;g7(Oom6/3Mt#`4NN7_8]o3=,f]r/IU'0cq$kG5L-5eqT3k)U6'eaR2p^H[YCpT7@M2SeIrAb9,?KcS:Yn>R7BH:!L&ZL.d;1599&"A2h<mj';,[=FU.aRU1C2%:"bklIC1qrZ_@A/`'Wh6#1c"-Rch.3,2lOOVFqt:dZ-[7aS1T5Eg*lu\ZmF[LF"iiZ+CJ@GN,=&uiZ"uH)gGu)_d<'WUtYUf5XPp\obIU0"A_NF`%fGa(<WasB1$::CJ)%mBE)>44"\,D_fE,6b_#I)qu<Z`J"X8AH["pgC(:Fe]fAX1XjQl=LKXaf_;_)@o$1pHh6'2N46>&WUk"`X>mi%#YF`:W?_K[k=O9Q(`q"aA8>>[CMte%@?ZTrXQdig6bM%9/VjhA-Tm*sIWJFY9Yl;="?6XT8B=M3@E;!M`n[%.+\O3-fgW`d3V<Hu0Eoil#N1WiTSlero4&.=q\9\A\$_@`aT2kbp8I#a-K9f`"G"sS$Wm3\Z!k]=l=(1b:)#l]*iU8"WQW]Cd^kt+2aoiO^85cHb=Id8%JQ+K'-ea&HKgIT33#k%!g[FB^L':qLi5s%oj$/89:H4(Hs"V`BRPE%]O($&WLLJ2PoJ9oXlll#9%Nn/2ZCgE3NDk=SNIn'>F@aEC]sft6d8LbW[Cf$,'(.+*h$^0?DF_!(SCpKC4!'R=Hr"!+B]N'#[3s,G#Q!<KoKCr@E&WXA?L3O2@Rh^BMmXe-T,nVQ"bP?HiEnQ]J618G8djB2P+V1lNC<*3['Yk0Q*4s3IdG,tHNFXOJ&]%^^t"Gp#\Ts:4-s1jKm$,sP9.+b7hoKE60M'HXS38CS/V#M:t49.7HHiXnl(Wm9sP$c<E1Q[O_P%WndPXJ8]jWTl-9?m1J+H)!JaBBe\d1Cn(X;35(j&?<&b0JO=CT@Wcnn%8!3KSp?oU?.Xn=(98]VT[L4Co><qfn>2IrH^>dZINC>fl4S;Jn;,8Yn[;q#7l>b??CG\&pj3.,7$+*0>\CgVj>du3lO/B2'NEDB?$*Ga\Oe5mK!>e403u!EJ^qRIWl]kRR1t!qZWh`hO.;Vg?D*Y*.n#%;<=OWjFYPOE&_8V24op)=-.)t%*ObsN4\IJ:B)4VWq!K$Sh./b&UN4V<Mh)d-4Ubl1J_<GQ?SQ8]T<d5,kB6NR4Lq5glJ7S/p&^m@c8;"t"lrp;gL::qIG[9bdo-6!**]eE"q7-R`P,0U:WM8cpSG,<C+gC0@?2502h,:;Y:2Pu.,h9?G3pIap$Uu8Qnrukt3PMF6oPUL0lct&`U\I*W?_N`8oo,LiC!MSXn5ENi`.R[t=1n8*UX&Q]YWD+p^%?2hp?q8fS<.YX5nnYZpn@#V-Mp;!PerkueiLO^$A<:88lZRL$nbDg^YfR5@FkpF,efb<hn>CD(_9fu0r<+r(;p6=dC3>I%!Otan!UhBGa;*[0?AMnT&!*J8tN'R!s-LbfB9IopJX8FqHU,XRef#Y:tDfV$YZnfCC>OSBW>:dqmHiCq\Us]NaUup\R.ZmTa4[0Dfst]LFHJKj&\Um4!iJL6b)5!kV*_4rWm_3MC&alDH?j_5b>_XDL>!-5i]@RhT)GXBKr[2cS8P8U.3_M+W.j>pE"a&]SUHS'E/mnSjGIGZRJ;)f1-YU(m.&ZBW\i&#K_FB!8A#g#\Ui<0V:em(PlDn=AmjEC,Spr':!ohfshT,/PZ#!imT0A^2>9k.jM#f-d['YQF5RI%r"*Ihk$^ONl3QHBn0Bcgh3,^CJDV_Y,q9I5U'F-8LF\8dF<dEZ]G!PDjT9^W(e&_8p`Z#*`$1j&I7M[*;6KlT9recH2N2ZRSgIl'K0DPlcPlh_SRE3CKPXXeP`NHi7%:6TadhElA4gHHOm=5W0"hI[FV,W5(`.-#_>>R&S`EM]]u-9)r2At>in@QP/F9%OJ7*9O4;)2o`lJ*N#k?9]6BJ5f5Ie+<k^oAmTt:4Zf(%sD!?Np~>endstream
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
 endobj
 17 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2634
+/Length 10092
 >>
 stream
-Gau0E>BAQ1&UsJXpg,`9An[S+9Dmir-Q.,'P8m),g6oYt,\/'q!!WG"WfnO^=\tpUe<ZUoBC(aO0!X;CDqJ>a#SA9OTCihA3Q(Z^#Z6Q6*)XjVb^RTNZ]f;TXA"O+X2)lP9Toa`$DT)3E;fJu+fSS(,\:,=-*f(3H'+'s>'rHcZ7UlJ3AG):RY=`JQ:>"`k$Vn(Q>m7Q6OO*l,,?AT@`1!LcB^G<p%H;r2(l*%>-(,m4(1s,/+=Re<n<\QG+q:?*Cm;:@4eS@o]SBr*:NM,E>[kg_<`[acUj'9X=T?5OsKi5>_[=d^AZ*o\!'CjN9)J1PbhqkU0a"O_BR4H&hFNV.ZV?.5u%+J'I"^_kAOft\Q<oB3][.XGs0%aI)jE+=22MiqeNkBoZqmBrsPI^pY_5`.2&kl8u&<fb6A^]#Tlk3Tne[lr+oep384^V@/<V(XJAsNWs6#m7\JlaYGKu9/lBUIUaV?qq9sG[BN\L]X`@J%/BV&r,;=Ur&qU&%=-AA&oFe4!,#8TNC?nGkSeb`u/L)t[ndZl[rB0O(A*"lb7EDd,kF?*75/]I\=S;9Uj-8Zc.Y%C!k:ugWI)<r'A6qYqb)4$8];lulXF_b:V4t0jY,+3-[DFqiK%o.<8%g?DbPr[R2s]PQa*k(lHP@^M@eL2aqRk_rdR'tFm2OINJ4%LI@WkP&;8pt#A41F'<a\d2k&CD;56`,+#^kGYBEd32kd?$;f#qq[PRA&]m>"L7Fa=GsY23G/:KWXCh_#D<pDAFQ[CN,-0!u&5l*W2GC9:^>D?:[&[Cd9N!>o7!=c";?3Bj'"SurWY.?"0f>Jt%[]AFIGOFW9eUe`he0`Wkr`e)*c>-!B9);J0&2pWPQQR+/3<J4GUmMd^",?bYaX@7Xm@]k]@jX[<Jp+-+Z16CAWCeC:npgX;Qj@]M.V7(;*?#/PeDM7DD!c)Xj>KrWFaL:K<1Yg*;5\FX+GcFJ8,V2$;8L@rKV-AnU!4O4ZZe$JCOF^)g'i,3kA)LYhI9G(4?MILL80_l)<pSMS$Xae)3+:/O^$M9^Q>.j2L>2nZQi#!iPq5+Z=m-\*<Qe5NL*>gcGP_L'(skH3K!:+C=Q10"J"ot^[e2i<T=GOL>.&_B<MV@MIMMYVDUSP6'd!P6+2h$%5f(K+\nkU>7J6d_pl$D#hC-deBtr1QnFpTXVSG<k[KA(jC"Ce(FP9P@goKmRi-Ue#;k-(ob(KDKJNG3IBuAAN[mok!K9"+ZF1q%`NFJ4OHA!`VBK,]q"M[)5/"s2qD8.HLOj]j1)pptJ0QN`hAJi;R29ld]<=jqZ5@6n@dmHY)[eMk7(@F5Aj]3IU'!P[J,OUnK6bIrh&._>*f96JI:KUKU@8VWA8JYAV(^ZF=1g+6YL@s%A0=SV6?.2c,SqkeDnD:K[`UIE65I>n'X=&n?RqTNaSnS+@UA:s;UA;E`k$-l.jDRMFDhpo@^DSK7koD5PAu,3&GGP#'OlBTtOlC9`8sH3%\+G*Xf/TVK'0RG?7`le`9i\JMB%>];j.NTO,qDH/Te_]*kD3]enOj+j07SB0qZ:$%T!rr%HUTYOj:bn'"Q1'(n%)PW#%'9-$Q?UT7Q0$.LA,R/%&E07B48`A9/Xr-m^V"ZgP\[H"$T/of3V$cY`M>)4-,e@PePGV%o_m]Ophh;",L"-c:FDsN3?<a%*riV0;bTS4TRWtXMXAf^_\mK;>+hK:_W[-h&4+q")k<u(5C=5r-:VhP+74WMW,>V2,56[qk7nj@C?_dG>jH;bY*kIKb]oZD5e*@Vh'>cJE^0N\Pa]p=LHl`8l$(R?C$jQNAgR_CF:[f5OcjjG^$T>3/qL1]B3b+d)jD<ebN=L#H3'q..'d90q)W(Y-AVZp4EHCP5oNs]C`!9XE7\6c)'F"QFn6L[`L\RX,"E+c<&`P!W6EmrDn07>+H8'*T#5]adWGKf7)FXCZULm]g6As>kb61k$N*J:G^qSLq,3+eUlbf-:>QU20C4CSM4(ph@:Nr#2a0)/1Z)/,ZR.DZD%Nk3hocnH9C_9?FsY)][c<MAk^\EBGos-T?b1Ln-MQ4a4hEgF&L1V8*IA/E7o-5i2Y0T)P<,@6N]J3-hnM64%)A3L?MWU7>$<^NV.EGGs9-B"/"k[e'W<Z%Ee11?M7c@phZm%FC"V]=7moUNR=%If1Muj-t#0ki)W%i#D?kilfD$C`fGIQTG^El]7Y3hAl%=_rTa(+jjq:s7jXgAcDER=V0-IYY_/VcHB%7D5EJgsG1gj'=416T\W.UV$&rD:0"C5,\0.E49=*EYDeF1@f;*sZYA&r##r<&5N+b/g6n:g/>JC>rO.tZh3ruDFDCAVHY(a:#NnYN0(9jr[I..t0\p!_b*@ItjUm2Wnm:L%7)pu`q*.&<0gj9#_!qMf8Fk_4GV[^BQPTZ5I]QQ3+30nVHEP1bCA`rqms0ekQ,MhM[^;KR9OE8IiY&chuUBD;k-._sken7#AB2QskiAW&$>/,IQ0q\;P9/QV$;@RV5;0*MYYUF5.]uK<EY^Pi_)SY`!k2h@K3.3<AI5.P,/BHhtq[7[9_`,CC3($mA8]hQGm"Mno=(>uY@!(i?g!XMWL=obfRgKWQ^t&[($;;PN/Ys)0YSH+QoM2jc5D(KbTR*.+(KER7!<~>endstream
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+q
+0.847059 0.878431 0.901961 RG
+n
+39.6 34.56 m
+555.6756 34.56 l
+S
+BT
+/F1 7 Tf
+8.4 TL
+ET
+0.345098 0.415686 0.458824 rg
+BT
+1 0 0 1 40.32 22.32 Tm
+(CGPRR AI Developer case \174 constructed data unless stated \174 26 Nov 2026) Tj
+T*
+ET
+BT
+1 0 0 1 541.3336 22.32 Tm
+(6 \057 6) Tj
+T*
+ET
+Q
+q
+1 0 0 1 45.6 784.4898 cm
+q
+0.070588 0.203922 0.301961 rg
+BT
+1 0 0 1 0 3 Tm
+/F2 16 Tf
+19 TL
+(PART F3 \057 G \174 DELIVERY AND DECISION) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 766.4898 cm
+q
+0.031373 0.494118 0.545098 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 10 Tf
+12 TL
+(Fourteen delivery milestones to 15 March 2027) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49.2378 533.9898 cm
+q
+0.070588 0.203922 0.301961 rg
+n
+0 229.5 496.8 -15.3 re
+f*
+1 1 1 rg
+n
+0 214.2 496.8 -15.3 re
+f*
+0.917647 0.945098 0.964706 rg
+n
+0 198.9 496.8 -15.3 re
+f*
+1 1 1 rg
+n
+0 183.6 496.8 -15.3 re
+f*
+0.917647 0.945098 0.964706 rg
+n
+0 168.3 496.8 -15.3 re
+f*
+1 1 1 rg
+n
+0 153 496.8 -15.3 re
+f*
+0.917647 0.945098 0.964706 rg
+n
+0 137.7 496.8 -15.3 re
+f*
+1 1 1 rg
+n
+0 122.4 496.8 -15.3 re
+f*
+0.917647 0.945098 0.964706 rg
+n
+0 107.1 496.8 -15.3 re
+f*
+1 1 1 rg
+n
+0 91.8 496.8 -15.3 re
+f*
+0.917647 0.945098 0.964706 rg
+n
+0 76.5 496.8 -15.3 re
+f*
+1 1 1 rg
+n
+0 61.2 496.8 -15.3 re
+f*
+0.917647 0.945098 0.964706 rg
+n
+0 45.9 496.8 -15.3 re
+f*
+1 1 1 rg
+n
+0 30.6 496.8 -15.3 re
+f*
+0.917647 0.945098 0.964706 rg
+n
+0 15.3 496.8 -15.3 re
+f*
+1 1 1 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 4 217.2 cm
+q
+1 1 1 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 7.3 Tf
+9.3 TL
+(Week) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38.56 217.2 cm
+q
+1 1 1 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 7.3 Tf
+9.3 TL
+(Dates) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 117.76 217.2 cm
+q
+1 1 1 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 7.3 Tf
+9.3 TL
+(Milestone \057 exit evidence) Tj
+T*
+ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 4 201.9 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(1) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38.56 201.9 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(1\0557 Dec) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 117.76 201.9 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(Scope\054 data map\054 fact schema and source owners) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 186.6 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(2) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38.56 186.6 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(8\05514 Dec) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 117.76 186.6 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(OCR\057table QA and retention design) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 171.3 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(3) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38.56 171.3 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(15\05521 Dec) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 117.76 171.3 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(Versioned fact store and hard metadata filters) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 156 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(4) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38.56 156 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(22\05528 Dec) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 117.76 156 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(Roman\055script normalization and hybrid retrieval) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 140.7 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(5) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38.56 140.7 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(29 Dec\0554 Jan) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 117.76 140.7 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(First 200 gold questions\073 citation\057numeric tests) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 125.4 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(6) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38.56 125.4 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(5\05511 Jan) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 117.76 125.4 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(Refusal\054 escalation and answer workflow) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 110.1 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(7) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38.56 110.1 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(12\05518 Jan) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 117.76 110.1 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(Hirrx extraction\057ranking\073 simulated rules labelled) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 94.8 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(8) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38.56 94.8 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(19\05525 Jan) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 117.76 94.8 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(Fairness\054 maternity invariant and deletion design) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 79.5 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(9) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38.56 79.5 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(26 Jan\0551 Feb) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 117.76 79.5 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(Integrated local inference and evaluation) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 64.2 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(10) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38.56 64.2 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(2\0558 Feb) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 117.76 64.2 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(Traffic replay\054 p95 and GPU memory test) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 48.9 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(11) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38.56 48.9 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(9\05515 Feb) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 117.76 48.9 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(Season load test\073 second\055GPU decision) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 33.6 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(12) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38.56 33.6 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(16\05522 Feb) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 117.76 33.6 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(Security\054 counsel review and incident drill) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 18.3 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(13) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38.56 18.3 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(23 Feb\0551 Mar) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 117.76 18.3 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(500\055question set and pilot rehearsal) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 3 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(14) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38.56 3 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(2\05515 Mar) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 117.76 3 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 7.3 Tf
+9.3 TL
+(Canary\054 monitoring\057runbook\054 rollback and staged launch) Tj
+T*
+ET
+Q
+Q
+q
+1 J
+1 j
+0.796078 0.835294 0.862745 RG
+0.35 w
+n
+0 229.5 m
+496.8 229.5 l
+S
+n
+0 0 m
+496.8 0 l
+S
+n
+0 0 m
+0 229.5 l
+S
+n
+496.8 0 m
+496.8 229.5 l
+S
+n
+0 214.2 m
+496.8 214.2 l
+S
+n
+0 198.9 m
+496.8 198.9 l
+S
+n
+0 183.6 m
+496.8 183.6 l
+S
+n
+0 168.3 m
+496.8 168.3 l
+S
+n
+0 153 m
+496.8 153 l
+S
+n
+0 137.7 m
+496.8 137.7 l
+S
+n
+0 122.4 m
+496.8 122.4 l
+S
+n
+0 107.1 m
+496.8 107.1 l
+S
+n
+0 91.8 m
+496.8 91.8 l
+S
+n
+0 76.5 m
+496.8 76.5 l
+S
+n
+0 61.2 m
+496.8 61.2 l
+S
+n
+0 45.9 m
+496.8 45.9 l
+S
+n
+0 30.6 m
+496.8 30.6 l
+S
+n
+0 15.3 m
+496.8 15.3 l
+S
+n
+34.56 0 m
+34.56 229.5 l
+S
+n
+113.76 0 m
+113.76 229.5 l
+S
+Q
+Q
+Q
+q
+1 0 0 1 45.6 481.9898 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 37.2 Tm
+/F1 8.8 Tf
+11.5 TL
+(The last milestone spans two calendar weeks\073 14 delivery milestones cover 1 Dec to the 15 Mar launch\056 Main risks\072 Roman\055script) Tj
+T*
+(recall\057stale\055source errors\073 p95\057throughput shortfall\073 privacy or fairness incident\056 Go only if every page\0553 gate passes\054 there are) Tj
+T*
+(zero stale\055session citations\054 target p95 passes\054 deletion\057recovery drills pass and two counsellors sign the gold set\056 Otherwise) Tj
+T*
+(delay or offer lookup\055only service\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 443.9898 cm
+q
+0.031373 0.494118 0.545098 RG
+0.8 w
+0.917647 0.945098 0.964706 rg
+n
+-6 -6 516.0756 45 re
+B*
+Q
+q
+0.070588 0.203922 0.301961 rg
+BT
+1 0 0 1 0 24 Tm
+/F2 9 Tf
+11 TL
+-0.004337 Tw
+(G2\056 The claim that this is only a data problem is incomplete\056 Product shape is the risk\072 when a model can generate fee) Tj
+T*
+0 Tw
+(or bond numbers\054 one retrieval mistake becomes a confident harmful answer\056 Keep facts in a versioned\054) Tj
+T*
+(source\055linked table\073 use the model for language\073 make refusal acceptable\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 400.7898 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 29.9 Tm
+/F1 7.3 Tf
+9.3 TL
+(Assumptions and limits\072 all institutions\054 people\054 figures and incidents in the case are constructed\056 Part E uses synthetic documents\054 BM25 \053 char) Tj
+T*
+(TF\055IDF\057SVD and deterministic extractive\057stub generators\073 no paid API or pretrained model\056 Capacity\057cost are estimates\054 not GPU benchmarks\056 Validate) Tj
+T*
+(M\057S\057encoder co\055residency\054 OCR\054 80 TFLOP\057s prefill\054 traffic shape\054 cache\057lookup hit rates\054 AC load\054 replacement reserve\054 70\045 utilization and 90\05710) Tj
+T*
+(Current CTC in the cost model is INR 0\057year\073 the internship is unpaid since June 2026\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 357.5898 cm
+q
+0.12549 0.168627 0.2 rg
+BT
+1 0 0 1 0 29.9 Tm
+/F1 7.3 Tf
+9.3 TL
+(Official sources checked 26 Nov 2026\072 India Code Act\072 https\072\057\057www\056indiacode\056nic\056in\057bitstream\057123456789\05722037\0571\057a2023\05522\056pdf \174 MeitY G\056S\056R\056 843\050E\051\072) Tj
+T*
+(https\072\057\057www\056meity\056gov\056in\057static\057uploads\0572025\05711\057c56ceae6c383460ca69577428d36828b\056pdf \174 DPDP Rules\054 2025\072) Tj
+T*
+(https\072\057\057www\056meity\056gov\056in\057static\057uploads\0572025\05711\05753450e6e5dc0bfa85ebd78686cadad39\056pdf \174 NVIDIA MIG supported GPUs\072) Tj
+T*
+(https\072\057\057docs\056nvidia\056com\057datacenter\057tesla\057mig\055user\055guide\057latest\057supported\055gpus\056html) Tj
+T*
+ET
+Q
+Q
+
+endstream
 endobj
 18 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 3156
+/Author (\050anonymous\051)
+/CreationDate (D\07220261126191035\05305\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261126191035\05305\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (\050unspecified\051)
+/Title (CGPRR Private AI Platform \055 Design Note)
+/Trapped /False
 >>
-stream
-Gatm>>>sRl&q9"FoZO4CpVaB!]8%aL"qH!7)&Cjb[8m*uaIP_W/U8U%fkeoo5:,DXQt7sE;G[q8mJbh3>.:\&+bBuus3"VsTC*l8TKm"sT)_SW$MPY#rVb-1,>tC-PZ9ukU.c4-Ul&iN;n0M'P)rWgLEn0K%P;3o7e.bX>\N'`B^N6I?H]HLP,)5[PsA69j^eoIc,qe:5u6;=X.Ul:&P6GfA,#`3L#]M_S(h.,]n1<qA"u*7^mRL`$=$/4FjDYj:c$:fQOOi8`\Mc&/&XGq<-*kj3<'$Is+'tg>o5Y*=\;8K,l%pT%O(2qrQETTUMXZ^ae:+]P*T)S]QH&"7?j&`O>ok43!PPIBR9MM&L>YIGS(&&4k5hXjS7m0p)Yh!#iQE1_YO'>=.eC-rW]8Bcf+g#g""p/ViOV?q0Of@rZmka-:It]X\qba+PDYADhEnU_*gJSfEZJkH>O6?eC]R;l6Wg36"?0J"',HIi0n@DF*nb\&$$mo;O!7h$)q5uPB6iE(!.T#E`,4h1Qm8XR/D1s_>S1fU+(qk\VX:maO:2][8*nT:Q$XY4@ZB7<("B6R?7=U^@RL5K>+\Q%A&c8'SE";R&"Zi*>O5;q5u+ps1.G>+7@1>^82dtCq(:FkY7W3mX2kBArbXa.t36.Aj"#=+Rpr/GFs1n^_J,7?7P^<"!%=On_q)).4O(pqI\XJbbFp9F%Qg<m,@nh1GqE'pnt?HF&A^np^Nth'036lpkgK!ee8.FZa9d#o.l@7+S#1MT\i4(LPS"t85R)^nj+0)JT]"5LSNBlf!9/r'?2U@5/WZeP;O3-CQ>&''(u!G2?d:H,i:PLG_"Y'J<U(/?c2=u^cn=FL6df<KO7J;T,K:R/!O9.N0qbS-nQi=p'i,^U@]!>1^ddh.S^M*p)17M8n,J/<i\''DJ)Ypd%Y)8SL:/:"$)k<h7r1c^&(18E=eJ?,'SO<>LbJH(p6;?5q:]r7f:5Q\pAsp@kE'<COpQX]YnY*O^d3eZ6=B%!>8Iog`V<CR2i$t&:bQ`)[gX"_,N9LI-K$<L<U$D@6N;;ls%tkK109WbhtH*l+Z]K6S';\,RZ#K'uPe,]>[?[=>L"8S2HB'bG8:6L5"%dP=@-1,*k]OmMeVM7-l'^BH5Ci<QlKcm6<r'56:ekRW4t!R`PdXV^Gk?gGf*?XSW221i/+FKCoTt=",Tm?Hi^74p2(lJiJ)d`J4H*?p[LCAcs]lW26^k&9?('@++m&Y-Ggpm2ua[_VI#>C4P50@)TTc2kY,@iusEnJTiCl::3mK7WI"0O;$.3,iK&Q93^jtN>K+LSM79d@RUC[*WdSsb1H-/#cN*p-543]A(RsH#eDMWKO3O5$8&\Y0E$e%!ir<L:%i.@k`g5rO=HpVCM5j6ef?N@,W(D/T"bpmaH`h/a(pZ>\F&bnUaAiLg3]5*+S?j"GnA$"@J(1>GK>+_luE56p!R4M)Wq/<5%B<-:0OkuCXKf)cZN^P^99\E836fBS2as[lL`TbU[S2,=VM%/XXtAp/R=o\PQd%&AD4\@Ib::BTqg<?N4LIr'l<:IFN,TTb7V*R$ELOqdnodZXOP,nZtc$ait!ZF`j2RJdo\:!m$Y),5,.Pe&Lj_B.S:gpP/UE.`5RpPY0'(o$l1qiGe;NT="RKbEOKP-4aM-co@3'Zk)SVQXG$8Kc*oU>Q$U0LX]equ(X9EIhqHes1;:0lf%-/S=L+L`?M!#WHu!Nh;YSc)>?dTKZaVjMg=X&s]eT?&`o<i[NQ!h7(,&L&/AABoGS,73nVrOI9@"Q8D`kc$/eP7kZE1';Y"r)jG5Hs@`+>u*Y!5*RIsJ1,Pa6F#g+o&PM3EA>).&KS/)-;!X.@-:Tjbr)Q@H\l9H(,C"e7FuCSkNkpg?jIVU(Qd\=0/sY=#kKOe(IBI'aq+"Kn/STS7YFmpK5^fF4$TNLVk#BImpQ=A,9b[F43UD.Z*re#K%c]&&%,.;^H6Bhk>M@a=`]P_R;+pV'ou#[AiUZ<;dH!;_d=2T6ei.C0:#1Bu+F"m\Q-]p5mas$Ehq*=*Rm_JeN:G<aPT[!mY8ENqM>KGluebLP<Xr!e+$n6E-I\jgB9me#FOniDFi9Al!AA0K0,*&TXu^RCTb:d_#-6f/(HN=>*_i(.0,(T-HGU>5A%69"_)Y^!]r''/I>UH+09m5N9pg#T%Q4m$O<U2dcD/l\k[FSQ_@,`:"q.H#XUa-SL]Q]SjgU'3Vg(@4^3&8'IVCo*JB>)aJ;h.7b?C:a[%'"H>hm[Ysj@i[V*A(W*`4'9^'!eXP(fDoOsVC9i_6XYLM`ZlRXdP+_-#2-Iqe7Ji$88Nu=BSE_X!F^pl[:k*$_XqBHAXP:/:ASS)FqFF%@csRc(FLo(DtMN+[Zadl*]-2I?k$GH5(VR`O*qc27(I:_V`gO/$+(1IY@JDVS7C_()G5]3,/ld61#e'ihcUUgNTo3CNs;62NG+#'msm:`1hWnorHbDaW4E1'0G2c?40!J4GFfE@NkW*N2"&rh$/@4OiOpJQJ6>K+6Rt.GMYF6"GQ^6:`u4doq!;u:E.!-I>b,5TGG!45Vfdp/'iGnClpa"'@q][ChB[WD@&/C7M&K--Y2"9f>]2FWFDft<"O:,i\?O/<.q="7DL:JU!]'nWX?U?W;=[l5oRe=VR5L^Np2McnLNan6Y%m]b"r1f.^4<X3_5FWo&X3m_?[VWj',lWi&PY%_]0=^>F<1HqI"pTp(4_gWi6p59i:P6c:I_Ck+%Jg4BQR/UNhD4-"hbXH`8iBT+4%^BXDoV-B-_G>J*+bqe]1lq!,^B+/6jCJ,;=Pt2$.P10A!laC]AtgH'`%FaUXMYT,\`#2=&,H!Brm=#0kHf52O,@X9F54<?n#Sq[R5hG33'I/f"g=SBZ0WOb+5i_m-GcC1M0Pj!;n?U9)3kNfkT^+cE*T$0%=oo`W"G2%'4">`q0h9;"tBhiH[prkl?"M7YGn$G.Q^20TW"gF7`0IHUIJKQ.]=+f-@.EfLQLSs2g88"A[@<YT7Qek'2fj`lc2IWKr?[nbHm\bF;(%[aeFj'[mMc(jf^Po5VJU<LfNZ^TE9[0HR(q<InC'X"VlI?uJOPa]db?d7JjCW-aFF&<<7\8"Ai1NScrF_K/Z/8W9^kRHfbg5?k:-W(d$DVYNGXuBm'gM[TIE:eW<''Kc~>endstream
 endobj
 xref
 0 19
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000526 00000 n 
-0000000731 00000 n 
-0000000936 00000 n 
-0000001141 00000 n 
-0000001346 00000 n 
-0000001551 00000 n 
-0000001621 00000 n 
-0000001928 00000 n 
-0000002018 00000 n 
-0000005071 00000 n 
-0000008055 00000 n 
-0000011408 00000 n 
-0000014347 00000 n 
-0000017073 00000 n 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000176 00000 n 
+0000000375 00000 n 
+0000008643 00000 n 
+0000008684 00000 n 
+0000008791 00000 n 
+0000008903 00000 n 
+0000009102 00000 n 
+0000012086 00000 n 
+0000012287 00000 n 
+0000015641 00000 n 
+0000015842 00000 n 
+0000018782 00000 n 
+0000018983 00000 n 
+0000026263 00000 n 
+0000026464 00000 n 
+0000036610 00000 n 
 trailer
 <<
-/ID 
-[<35ae36ba408eab16e13345cb9f13e377><35ae36ba408eab16e13345cb9f13e377>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 11 0 R
-/Root 10 0 R
 /Size 19
+/Root 1 0 R
+/Info 18 0 R
+/ID [ <35ae36ba408eab16e13345cb9f13e377> <35ae36ba408eab16e13345cb9f13e377> ]
 >>
 startxref
-20321
+36960
 %%EOF
