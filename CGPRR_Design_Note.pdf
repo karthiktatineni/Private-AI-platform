@@ -330,7 +330,7 @@ BT
 1 0 0 1 0 2 Tm
 /F1 7.3 Tf
 9.3 TL
-(INR 43\0566 lakh \0501 GPU\051\073 INR 54\0566 lakh \0502 GPUs\051\056) Tj
+(INR 63\0566 lakh \0501 GPU\051\073 INR 74\0566 lakh \0502 GPUs\051\056) Tj
 T*
 ET
 Q
@@ -1320,7 +1320,7 @@ endobj
 endobj
 15 0 obj
 <<
-/Length 7227
+/Length 7202
 >>
 stream
 1 0 0 1 0 0 cm
@@ -1481,7 +1481,7 @@ BT
 1 0 0 1 0 2 Tm
 /F1 7.3 Tf
 9.3 TL
-(INR 43\0566 lakh) Tj
+(INR 79\0566 lakh) Tj
 T*
 ET
 Q
@@ -1520,7 +1520,7 @@ BT
 1 0 0 1 0 2 Tm
 /F1 7.3 Tf
 9.3 TL
-(INR 54\0566 lakh) Tj
+(INR 90\0566 lakh) Tj
 T*
 ET
 Q
@@ -1559,7 +1559,7 @@ BT
 1 0 0 1 0 2 Tm
 /F1 7.3 Tf
 9.3 TL
-(INR 117\0563 lakh) Tj
+(INR 142\0565 lakh) Tj
 T*
 ET
 Q
@@ -1598,7 +1598,7 @@ BT
 1 0 0 1 0 2 Tm
 /F1 7.3 Tf
 9.3 TL
-(INR 43\0566 lakh) Tj
+(INR 68\0568 lakh) Tj
 T*
 ET
 Q
@@ -1676,7 +1676,7 @@ BT
 1 0 0 1 0 2 Tm
 /F1 7.3 Tf
 9.3 TL
-(INR 424) Tj
+(INR 774) Tj
 T*
 ET
 Q
@@ -1846,7 +1846,7 @@ BT
 1 0 0 1 0 48.7 Tm
 /F1 8.8 Tf
 11.5 TL
-(Annual CTC in this estimate\072 INR 0\056 The internship is unpaid and began in June 2026\056) Tj
+(Expected CTC used for staffing\055cost estimates\072 INR 10 lakh\057year\056) Tj
 T*
 (Other assumptions include a junior hire at INR 55\054000\057month for 33 months\054) Tj
 T*
@@ -1869,9 +1869,9 @@ BT
 1 0 0 1 0 25.7 Tm
 /F1 8.8 Tf
 11.5 TL
-(With modeled savings\054 both options cost about INR 43\0566 lakh over three years\073) Tj
+(With modeled savings\054 cloud costs INR 68\0568 lakh versus INR 79\0566 lakh on site\073) Tj
 T*
-(compare based on data control and operating needs\054 not the small modeled difference\056 Do not send) Tj
+(the decision also depends on data control and operating needs\054 not price\056 Do not send) Tj
 T*
 (personal data to a cloud service until counsel approves the exact data flow\056) Tj
 T*
@@ -1944,7 +1944,7 @@ endobj
 endobj
 17 0 obj
 <<
-/Length 10092
+/Length 10059
 >>
 stream
 1 0 0 1 0 0 cm
@@ -2802,7 +2802,7 @@ T*
 T*
 (M\057S\057encoder co\055residency\054 OCR\054 80 TFLOP\057s prefill\054 traffic shape\054 cache\057lookup hit rates\054 AC load\054 replacement reserve\054 70\045 utilization and 90\05710) Tj
 T*
-(Current CTC in the cost model is INR 0\057year\073 the internship is unpaid since June 2026\056) Tj
+(TCO staffing cost uses expected CTC of INR 10 lakh\057year\056) Tj
 T*
 ET
 Q
@@ -2860,9 +2860,9 @@ xref
 0000019884 00000 n 
 0000022824 00000 n 
 0000023025 00000 n 
-0000030305 00000 n 
-0000030506 00000 n 
-0000040652 00000 n 
+0000030280 00000 n 
+0000030481 00000 n 
+0000040594 00000 n 
 trailer
 <<
 /Size 19
@@ -2871,5 +2871,5 @@ trailer
 /ID [ <35ae36ba408eab16e13345cb9f13e377> <35ae36ba408eab16e13345cb9f13e377> ]
 >>
 startxref
-41002
+40944
 %%EOF
