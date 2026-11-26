@@ -31,7 +31,7 @@ endobj
 endobj
 4 0 obj
 <<
-/Length 8216
+/Length 8236
 >>
 stream
 1 0 0 1 0 0 cm
@@ -123,11 +123,11 @@ BT
 1 0 0 1 0 25.7 Tm
 /F1 8.8 Tf
 11.5 TL
-(Recommendation\072 keep counselling facts in a reviewed\054 source\055linked table\073 let software find and explain them\054 but never invent) Tj
+(Proposed approach\072 maintain a reviewed\054 source\055linked fact store for counselling fees\054 bonds and seats\056) Tj
 T*
-(an official fee\054 bond or seat figure\056 Test privately with synthetic data first\056 Consider a live pilot only after the quality and capacity) Tj
+(Use the model to interpret questions and explain sourced facts\054 not generate official figures\056) Tj
 T*
-(checks below pass\056) Tj
+(Begin with synthetic\055data testing\073 proceed to a live pilot only after quality and capacity gates pass\056) Tj
 T*
 ET
 Q
@@ -2411,20 +2411,20 @@ xref
 0000000083 00000 n 
 0000000176 00000 n 
 0000000375 00000 n 
-0000008643 00000 n 
-0000008684 00000 n 
-0000008791 00000 n 
-0000008903 00000 n 
-0000009102 00000 n 
-0000012086 00000 n 
-0000012287 00000 n 
-0000015641 00000 n 
-0000015842 00000 n 
-0000018782 00000 n 
-0000018983 00000 n 
-0000026263 00000 n 
-0000026464 00000 n 
-0000036610 00000 n 
+0000008663 00000 n 
+0000008704 00000 n 
+0000008811 00000 n 
+0000008923 00000 n 
+0000009122 00000 n 
+0000012106 00000 n 
+0000012307 00000 n 
+0000015661 00000 n 
+0000015862 00000 n 
+0000018802 00000 n 
+0000019003 00000 n 
+0000026283 00000 n 
+0000026484 00000 n 
+0000036630 00000 n 
 trailer
 <<
 /Size 19
@@ -2433,5 +2433,5 @@ trailer
 /ID [ <35ae36ba408eab16e13345cb9f13e377> <35ae36ba408eab16e13345cb9f13e377> ]
 >>
 startxref
-36960
+36980
 %%EOF
