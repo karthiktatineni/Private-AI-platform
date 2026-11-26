@@ -3,7 +3,7 @@
 Every number comes from Exhibits 1-3 of the case pack or from an ASSUMPTION
 declared in `A` / `HirrxParams` below.  Re-plan live when the panel changes a number:
 
-    python calc/capacity.py --vram 96 --traffic 1.5 --price 1.0 --cache 0.35 --ctc 1800000
+    python calc/capacity.py --vram 96 --traffic 1.5 --price 1.0 --cache 0.35 --ctc 1000000
 """
 from __future__ import annotations
 
@@ -241,8 +241,8 @@ def annual_chats(a: dict) -> float:
     return (a["chats_normal"] * (365 - 122) + a["chats_season"] * 121 + a["chats_result"]) * a["traffic_mult"]
 
 
-def tco(a: dict, price_mult: float = 1.0, my_ctc: float = 1_800_000) -> dict:
-    """3-year TCO. `my_ctc` is a PLACEHOLDER (18 lakh): replace with the candidate's real CTC."""
+def tco(a: dict, price_mult: float = 1.0, my_ctc: float = 1_000_000) -> dict:
+    """3-year TCO. `my_ctc` is a candidate-provided annual CTC input."""
     en = energy_cost()
     chats_yr = annual_chats(a)
     resumes_yr = 52 * 4_000
@@ -304,7 +304,7 @@ def main() -> None:
     ap.add_argument("--cache", type=float, default=None, help="override answer-cache hit rate for all scenarios")
     ap.add_argument("--lookup", type=float, default=None, help="override lookup share (0..1)")
     ap.add_argument("--tflops", type=float, default=None, help="sustained prefill compute assumption")
-    ap.add_argument("--ctc", type=float, default=1_800_000, help="your annual CTC in INR (placeholder: 18 lakh)")
+    ap.add_argument("--ctc", type=float, default=1_000_000, help="your annual CTC in INR (candidate-provided value: INR 10 lakh)")
     args = ap.parse_args()
     a = apply_overrides(A, args.vram, args.traffic, args.cache, args.lookup, args.tflops)
 
