@@ -1,0 +1,36 @@
+{"qid":"HI-01","question":"Aster Medical College ki 2026-27 wali tuition fees kitni hain?","gold_docs":["FEE-HA-2026"],"answerable":true,"lang":"hi"}
+{"qid":"HI-02","question":"Banyan Institute of Medicine ki purani 2025-26 fee batao.","gold_docs":["FEE-BI-2025"],"answerable":true,"lang":"hi"}
+{"qid":"HI-03","question":"Cobalt Valley Medical College me 2026-27 ke liye fees kya hai?","gold_docs":["FEE-WE-2026"],"answerable":true,"lang":"hi"}
+{"qid":"HI-04","question":"Delta Shore Medical College ka 2026-27 bond amount kitna hai?","gold_docs":["BOND-TA"],"answerable":true,"lang":"hi"}
+{"qid":"HI-05","question":"Aster Medical College ka bhond kitna hai 2026-27?","gold_docs":["BOND-HA"],"answerable":true,"lang":"hi"}
+{"qid":"HI-06","question":"Aster Medical College ka 2026-27 hostal charge kitna hai?","gold_docs":["FEE-HA-2026"],"answerable":true,"lang":"hi"}
+{"qid":"HI-07","question":"Counselling calendar kab khulta hai?","gold_docs":["GEN-01"],"answerable":true,"lang":"hi"}
+{"qid":"HI-08","question":"Applicants ko identity documents ready rakhne chahiye?","gold_docs":["GEN-02"],"answerable":true,"lang":"hi"}
+{"qid":"HI-09","question":"Choice filling ki window me changes kar sakte hain?","gold_docs":["GEN-04"],"answerable":true,"lang":"hi"}
+{"qid":"HI-10","question":"Document verification assigned centre par hota hai?","gold_docs":["GEN-03"],"answerable":true,"lang":"hi"}
+{"qid":"HI-11","question":"Aster Medical College ki 2028-29 tuition fee kya hogi?","gold_docs":[],"answerable":false,"lang":"hi"}
+{"qid":"HI-12","question":"Wakanda me Aster Medical College ka 2026-27 fee record dikhaiye.","gold_docs":[],"answerable":false,"lang":"hi"}
+{"qid":"BN-01","question":"Aster Medical College er 2026-27 tuition fee koto?","gold_docs":["FEE-HA-2026"],"answerable":true,"lang":"bn"}
+{"qid":"BN-02","question":"Banyan Institute of Medicine er fees 2025-26 e koto chilo?","gold_docs":["FEE-BI-2025"],"answerable":true,"lang":"bn"}
+{"qid":"BN-03","question":"Cobalt Valley Medical College bond amount koto 2026-27?","gold_docs":["BOND-WE"],"answerable":true,"lang":"bn"}
+{"qid":"BN-04","question":"Delta Shore Medical College er bond koto 2026-27?","gold_docs":["BOND-TA"],"answerable":true,"lang":"bn"}
+{"qid":"BN-05","question":"Aster Medical College er hostel charge koto 2026-27?","gold_docs":["FEE-HA-2026"],"answerable":true,"lang":"bn"}
+{"qid":"BN-06","question":"Counselling calendar June e opens, tai na?","gold_docs":["GEN-01"],"answerable":true,"lang":"bn"}
+{"qid":"BN-07","question":"Document verification assigned centre-e hoy?","gold_docs":["GEN-03"],"answerable":true,"lang":"bn"}
+{"qid":"BN-08","question":"Choice filling window-te revise kora jay?","gold_docs":["GEN-04"],"answerable":true,"lang":"bn"}
+{"qid":"BN-09","question":"Applicants identity documents ready rakhbe?","gold_docs":["GEN-02"],"answerable":true,"lang":"bn"}
+{"qid":"BN-10","question":"Aster Medical College er 2027-28 fee record ache?","gold_docs":[],"answerable":false,"lang":"bn"}
+{"qid":"BN-11","question":"Aster Medical College er fee in Wakanda koto?","gold_docs":[],"answerable":false,"lang":"bn"}
+{"qid":"BN-12","question":"Aster Medical College, Karnataka, 2026-27 fee koto?","gold_docs":[],"answerable":false,"lang":"bn"}
+{"qid":"MX-01","question":"Aster Medical College fee kitna for session 2026-27?","gold_docs":["FEE-HA-2026"],"answerable":true,"lang":"mixed"}
+{"qid":"MX-02","question":"Banyan Institute of Medicine er 2026-27 fee koto?","gold_docs":["FEE-BI-2026"],"answerable":true,"lang":"mixed"}
+{"qid":"MX-03","question":"Cobalt Valley Medical College bond amount kitna 2026-27?","gold_docs":["BOND-WE"],"answerable":true,"lang":"mixed"}
+{"qid":"MX-04","question":"Delta Shore Medical College 2025-26 tuition fee kitna tha?","gold_docs":["FEE-TA-2025"],"answerable":true,"lang":"mixed"}
+{"qid":"MX-05","question":"Fable Ridge Medical College ka 2026-27 hostel charge kitna hai?","gold_docs":[],"answerable":false,"lang":"mixed"}
+{"qid":"MX-06","question":"Aster Medical College bond amount in Karnataka 2026-27?","gold_docs":[],"answerable":false,"lang":"mixed"}
+{"qid":"MX-07","question":"Unspecified college ki 2026-27 tuition fee kya hai?","gold_docs":[],"answerable":false,"lang":"mixed"}
+{"qid":"MX-08","question":"Choice filling may be revised during the window, right?","gold_docs":["GEN-04"],"answerable":true,"lang":"mixed"}
+{"qid":"MX-09","question":"Where is document verification held, assigned centre par?","gold_docs":["GEN-03"],"answerable":true,"lang":"mixed"}
+{"qid":"MX-10","question":"Applicants should keep identity documents ready, thik?","gold_docs":["GEN-02"],"answerable":true,"lang":"mixed"}
+{"qid":"MX-11","question":"Aster Medical College hostel fee kitna badha?","gold_docs":[],"answerable":false,"lang":"mixed"}
+{"qid":"MX-12","question":"Aster Medical College er 2027-28 bond amount kitna hoga?","gold_docs":[],"answerable":false,"lang":"mixed"}

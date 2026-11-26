@@ -38,7 +38,8 @@ class Retriever:
     def __init__(self,docs:list[Doc]):
         self.docs=[d for d in docs if d.status=="active"]; self.embedder=LocalCharEmbedder(); self.embedder.fit([d.title+" "+d.text for d in self.docs])
     def search(self,q:Query,k:int=5)->list[Doc]:
-        cand=[(i,d) for i,d in enumerate(self.docs) if (not q.session or d.session==q.session) and (not q.state or d.state==q.state) and (not q.college or d.college.lower()==q.college.lower()) and (not q.quota or d.quota==q.quota) and (q.intent not in ("fee","bond","hostel","cutoff") or d.doc_type in (q.intent,"fee" if q.intent=="hostel" else q.intent))]
+        if q.state_status=="unsupported":return []
+        cand=[(i,d) for i,d in enumerate(self.docs) if (not q.session or d.session==q.session) and (not q.state or d.state==q.state) and (not q.college or d.college.lower()==q.college.lower()) and (not q.quota or d.quota==q.quota) and (q.intent not in ("fee","bond","hostel","cutoff") or d.doc_type in (q.intent,"fee" if q.intent=="hostel" else q.intent)) and (q.intent!="info" or d.doc_type=="noise")]
         if not cand:return []
         ix=[i for i,_ in cand]; docs=[d for _,d in cand]
         # Keep the vector space fixed across queries. Fit once on the complete

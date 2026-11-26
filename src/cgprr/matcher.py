@@ -15,7 +15,18 @@ def score(resume:dict,job:dict,fair:bool=True)->float:
 def rank(resumes:list[dict],job:dict,fair:bool=True)->list[dict]:
     out=[]
     for r in resumes:
-        s=score(r,job,fair); reason=f"Evidence: {r['specialty']} specialty and {', '.join(r['skills'])}."
-        second=f"Experience: {r['years']} years; simulated eligibility={'pass' if r['eligible'] else 'review'}; gap length is excluded."
-        out.append(dict(resume_id=r["resume_id"],score=s,explanation=reason+" "+second,resume=r))
-    return sorted(out,key=lambda x:(x["score"],x["resume_id"]),reverse=True)
+        s=score(r,job,fair)
+        eligible=bool(r["eligible"])
+        reason=f"Evidence: {r['specialty']} specialty and {', '.join(r['skills'])}."
+        if eligible:
+            reason+=f"\nExperience: {r['years']} years; gap length is excluded."
+            flag="eligible under SIMULATED rule - human review"
+        else:
+            reason+=f"\nEligibility: ineligible under SIMULATED rule - human review; excluded from ranked top-k."
+            flag="ineligible under SIMULATED rule - human review"
+        out.append(dict(resume_id=r["resume_id"],score=s,eligible=eligible,flag=flag,
+                        explanation=reason,resume=r))
+    order=lambda x:(x["score"],x["resume_id"])
+    eligible_rows=sorted((row for row in out if row["eligible"]),key=order,reverse=True)
+    ineligible_rows=sorted((row for row in out if not row["eligible"]),key=order,reverse=True)
+    return eligible_rows+ineligible_rows
